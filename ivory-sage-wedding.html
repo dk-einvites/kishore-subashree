@@ -1,0 +1,2072 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Kishore Kumar &amp; Subashree | Wedding</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #350c1c;
+        color: #f8e8c9;
+        font:
+          18px Georgia,
+          serif;
+        text-align: center;
+      }
+
+      button,
+      a.action {
+        display: inline-block;
+        background: #e3bd76;
+        color: #350c1c;
+        border: 0;
+        border-radius: 30px;
+        padding: 13px 22px;
+        font: inherit;
+        cursor: pointer;
+        text-decoration: none;
+      }
+
+      header {
+        padding: 80px 20px 50px;
+        background: radial-gradient(ellipse, #702b3d, #350c1c 70%);
+      }
+
+      h1 {
+        font-size: clamp(38px, 8vw, 76px);
+        font-weight: normal;
+        margin: 20px 0;
+      }
+
+      h2 {
+        font-size: 30px;
+        color: #813b32;
+      }
+
+      h3 {
+        color: #8b6231;
+        margin-top: 28px;
+      }
+
+      section {
+        max-width: 740px;
+        margin: 24px auto;
+        padding: 36px 24px;
+        background: #fff3dd;
+        color: #4b2330;
+        border: double 6px #bd9656;
+        border-radius: 110px 110px 8px 8px;
+      }
+
+      section p {
+        line-height: 1.65;
+        margin: 9px 0;
+      }
+
+      main {
+        padding: 12px;
+      }
+
+      .over {
+        text-decoration: overline;
+      }
+
+      .scan {
+        padding: 0;
+        border-radius: 8px;
+      }
+
+      .scan img {
+        width: 100%;
+        display: block;
+      }
+
+      .door {
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        display: grid;
+        place-items: center;
+        background: #350c1c;
+        overflow: hidden;
+      }
+
+      .panel {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 50%;
+        background: repeating-linear-gradient(
+          90deg,
+          #532034 0 12%,
+          #bd9656 12% 13%,
+          #350c1c 13% 25%
+        );
+        border: 8px double #d9b56d;
+        transition: transform 1.3s;
+      }
+
+      .left {
+        left: 0;
+      }
+
+      .right {
+        right: 0;
+      }
+
+      .open .left {
+        transform: translateX(-101%);
+      }
+
+      .open .right {
+        transform: translateX(101%);
+      }
+
+      .intro {
+        z-index: 1;
+        background: #350c1c;
+        padding: 32px;
+        border: double 5px #d9b56d;
+        border-radius: 100px 100px 10px 10px;
+      }
+
+      .open .intro {
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+
+      .petal {
+        position: fixed;
+        top: -20px;
+        color: #ed9a9e;
+        pointer-events: none;
+        animation: fall 5s linear forwards;
+        z-index: 20;
+      }
+
+      @keyframes fall {
+        to {
+          transform: translate(70px, 110vh) rotate(400deg);
+        }
+      }
+
+      nav {
+        position: sticky;
+        top: 0;
+        background: #350c1c;
+        padding: 10px;
+        z-index: 2;
+      }
+
+      nav button {
+        font-size: 15px;
+        padding: 9px 15px;
+      }
+
+      .placeholder {
+        border: 1px dashed #a97c47;
+        padding: 55px 10px;
+        margin: 15px;
+      }
+
+      .count {
+        font-size: clamp(20px, 5vw, 36px);
+        color: #e3bd76;
+      }
+
+      footer {
+        padding: 40px;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .panel,
+        .intro {
+          transition: none;
+        }
+
+        .petal {
+          display: none;
+        }
+      }
+
+      body {
+        background: #f7f5ed;
+        color: #29483d;
+        font-family: Georgia, "Noto Serif Tamil", serif;
+      }
+
+      header {
+        background: radial-gradient(ellipse at top, #fffdf4, #dce8d9);
+        color: #24483a;
+        padding: 75px 20px 45px;
+      }
+
+      section {
+        background: #fffdf7;
+        color: #29483d;
+        border: 1px solid #c4b17d;
+        border-radius: 24px;
+        box-shadow: 0 8px 30px #29483d12;
+        padding: 40px 24px;
+      }
+
+      h2,
+      h3 {
+        color: #466b53;
+      }
+
+      h2 {
+        margin-top: 0;
+      }
+
+      h3 {
+        border-top: 1px solid #e1d9bf;
+        padding-top: 20px;
+      }
+
+      button,
+      a.action {
+        background: #315a47;
+        color: #fffdf5;
+      }
+
+      nav {
+        background: #e8eee2;
+        box-shadow: 0 2px 10px #29483d22;
+      }
+
+      nav button[aria-pressed="true"] {
+        background: #b59b60;
+        color: #172f24;
+      }
+
+      .door,
+      .intro {
+        background: #e8eee2;
+        color: #29483d;
+      }
+
+      .panel {
+        background: repeating-linear-gradient(
+          90deg,
+          #315a47 0 12%,
+          #b59b60 12% 13%,
+          #466b53 13% 25%
+        );
+      }
+
+      .count {
+        color: #466b53;
+      }
+
+      .placeholder {
+        background: #edf1e7;
+        border-color: #b59b60;
+      }
+
+      footer {
+        color: #466b53;
+      }
+
+      section:before {
+        content: "❦";
+        display: block;
+        color: #b59b60;
+        font-size: 30px;
+        margin-bottom: 14px;
+      }
+
+      main {
+        max-width: 900px;
+        margin: auto;
+      }
+
+      body {
+        background:
+          linear-gradient(#fffdf5bb, #fffdf5dd),
+          url("./Images/background_image.png") center/cover fixed;
+        background-color: #e5ebdf;
+      }
+
+      header {
+        background:
+          linear-gradient(#fffdf588, #fffdf5dd),
+          url("./Images/background_image.png") center/cover;
+        background-color: #e5ebdf;
+        min-height: 65vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      section {
+        background: rgba(255, 253, 247, 0.94);
+      }
+
+      .intro {
+        max-width: 90vw;
+      }
+
+      @media (max-width: 600px) {
+        body {
+          background-attachment: scroll;
+        }
+
+        header {
+          min-height: 55vh;
+        }
+
+        section {
+          padding: 28px 16px;
+        }
+      }
+
+      /* DK E-Invites Advertisement */
+
+.dk-advertisement {
+    text-align: center;
+    padding: 45px 20px 30px;
+    margin-top: 40px;
+    background: linear-gradient(
+        145deg,
+        #fffdf5,
+        #e5ebdf
+    );
+    border-top: 2px solid #b59b60;
+    color: #315a47;
+}
+
+.dk-divider {
+    color: #b59b60;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.dk-credit {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #85785b;
+    margin-bottom: 20px;
+}
+
+.dk-logo-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.dk-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #315a47;
+    border: 3px solid #b59b60;
+    color: #e8d5a0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 8px 25px #315a4733;
+    transition: transform 0.4s ease;
+}
+
+.dk-logo:hover {
+    transform: scale(1.1);
+}
+
+.dk-logo span {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.dk-logo small {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.dk-advertisement h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin: 20px 0 8px;
+    color: #315a47;
+}
+
+.dk-tagline {
+    color: #85785b;
+    font-style: italic;
+    font-size: 16px;
+}
+
+.dk-description {
+    max-width: 400px;
+    margin: 20px auto;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.dk-instagram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 14px 25px;
+    border-radius: 50px;
+
+    background: linear-gradient(
+        45deg,
+        #f09433,
+        #dc2743,
+        #bc1888
+    );
+
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px #0002;
+    transition: transform 0.3s ease;
+}
+
+.dk-instagram:hover {
+    transform: translateY(-4px);
+}
+
+.dk-username {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.dk-copyright {
+    font-size: 11px;
+    color: #85785b;
+    margin-top: 25px;
+}
+
+
+
+/* Bride and Groom Photo Section */
+
+.couple-section {
+    padding: 40px 15px;
+    text-align: center;
+    background: rgba(255, 253, 245, 0.85);
+    border: 1px solid #B59B60;
+    border-radius: 25px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.couple-heading {
+    color: #315A47;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.couple-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.person {
+    flex: 1;
+    max-width: 280px;
+    min-width: 0;
+    text-align: center;
+}
+
+.couple-photo {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+    box-sizing: border-box;
+
+    border: 3px solid #B59B60;
+    border-radius: 150px 150px 20px 20px;
+
+    padding: 5px;
+    background: #FFFDF5;
+    margin: 0 auto;
+
+    box-shadow: 0 10px 30px #315A4733;
+    transition: transform 0.5s ease;
+}
+
+.couple-photo:hover {
+    transform: scale(1.04);
+}
+
+.person-label {
+    color: #B59B60;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+.person h3 {
+    color: #315A47;
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.person p {
+    color: #315A47;
+}
+
+.couple-heart {
+    color: #B59B60;
+    font-size: 35px;
+    animation: heartBeat 1.8s infinite;
+}
+
+.couple-quote {
+    margin-top: 30px;
+    font-style: italic;
+    color: #85785B;
+    font-size: 18px;
+}
+
+@keyframes heartBeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .couple-container {
+        gap: 8px;
+    }
+
+    .couple-heading {
+        font-size: 24px;
+    }
+
+    .couple-photo {
+        border-width: 2px;
+        padding: 3px;
+    }
+
+    .person h3 {
+        font-size: 16px;
+    }
+
+    .person p {
+        font-size: 12px;
+    }
+
+    .couple-heart {
+        font-size: 20px;
+    }
+
+    .couple-quote {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .couple-heart {
+        animation: none;
+    }
+
+    .couple-photo {
+        transition: none;
+    }
+}
+
+
+
+/* ==================================
+   DK E-INVITES - LIFETIME MEMORIES
+   ================================== */
+
+.memories-section {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+
+    background: rgba(255, 253, 245, 0.94);
+    border: 1px solid #B59B60;
+    border-radius: 25px;
+
+    text-align: center;
+    color: #315A47;
+
+    box-shadow: 0 10px 35px #315a4715;
+}
+
+.memories-section [hidden],
+.photo-viewer[hidden] {
+    display: none !important;
+}
+
+.memories-decoration {
+    color: #B59B60;
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.memories-section h2 {
+    color: #315A47;
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.memories-section h3 {
+    color: #315A47;
+    font-size: 24px;
+}
+
+.memories-section p {
+    line-height: 1.8;
+}
+
+.memory-cover img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    max-height: 600px;
+
+    object-fit: contain;
+
+    margin: 30px auto;
+    border: 3px solid #B59B60;
+    border-radius: 20px;
+    box-sizing: border-box;
+
+    box-shadow: 0 10px 25px #0002;
+}
+
+.memory-heart {
+    font-size: 55px;
+    color: #B59B60;
+    animation: memoryHeartbeat 2s infinite;
+}
+
+.marriage-counter {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 450px;
+    margin: 30px auto;
+}
+
+.marriage-box {
+    background: linear-gradient(
+        145deg,
+        #FFFDF5,
+        #E5EBDF
+    );
+
+    border: 1px solid #B59B60;
+    border-radius: 15px;
+    padding: 22px 8px;
+
+    box-shadow: 0 5px 15px #315a4715;
+}
+
+.marriage-box span {
+    display: block;
+    color: #315A47;
+    font-size: 38px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+.marriage-box small {
+    display: block;
+    color: #85785B;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.memory-quote {
+    color: #85785B;
+    font-style: italic;
+    font-size: 18px;
+}
+
+.wedding-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 30px auto;
+}
+
+.wedding-gallery button {
+    display: block;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+.wedding-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    box-sizing: border-box;
+
+    border: 2px solid #B59B60;
+    border-radius: 15px;
+
+    transition: transform 0.4s ease;
+}
+
+.wedding-gallery img:hover {
+    transform: scale(1.03);
+}
+
+#galleryPending {
+    color: #85785B;
+    font-style: italic;
+    padding: 20px;
+}
+
+.photo-viewer {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.94);
+    z-index: 99999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.photo-viewer img {
+    max-width: 95%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.close-viewer {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+
+    color: white;
+    background: transparent;
+    border: none;
+
+    font-size: 45px;
+    cursor: pointer;
+}
+
+@keyframes memoryHeartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .memories-section {
+        padding: 25px 12px;
+        margin: 25px 10px;
+    }
+
+    .memories-section h2 {
+        font-size: 25px;
+    }
+
+    .memories-section h3 {
+        font-size: 20px;
+    }
+
+    .marriage-counter {
+        gap: 7px;
+    }
+
+    .marriage-box span {
+        font-size: 28px;
+    }
+
+    .marriage-box small {
+        font-size: 11px;
+    }
+
+    .wedding-gallery {
+        gap: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .memory-heart {
+        animation: none;
+    }
+
+    .wedding-gallery img {
+        transition: none;
+    }
+}
+
+
+
+
+    </style>
+  </head>
+<audio id="weddingMusic" loop preload="auto">
+    <source src="./Music/Wedding_song.m4a" type="audio/mp4">
+</audio>
+  <body>
+    <div class="door" id="door">
+      <div class="panel left"></div>
+      <div class="panel right"></div>
+      <div class="intro">
+        <p>Divine blessings</p>
+        <h1>Kishore Kumar<br>&
+        <br/>Subashree</h1>
+        <p>12 February 2027</p>
+        <button id="enter">Open Royal Invitation</button>
+      </div>
+    </div>
+    <header>
+      <p data-en="❦ THE WEDDING ❦" data-ta="❦ திருமண விழா ❦">
+        ❦   THE ROYAL WEDDING   ❦
+      </p>
+      <h1
+        data-en="Kishore Kumar &amp; Subashree"
+        data-ta="கிஷோர் குமார் &amp; சுபஸ்ரீ"
+      >
+        Kishore Kumar<br />&amp;<br />Subashree
+      </h1>
+      <p
+        data-en="12 February 2027 · Chennai"
+        data-ta="12 பிப்ரவரி 2027 · சென்னை"
+      >
+        12 February 2027 · Chennai
+      </p>
+      <div class="count" id="count"></div>
+    </header>
+    <nav>
+      <button data-language="en">English</button>
+      <button data-language="ta">தமிழ்</button>
+      <button id="music">Play sample music</button>
+    </nav>
+    <main>
+      <div id="en">
+        <div class="couple-section">
+
+            <h2 class="couple-heading">The Beautiful Couple</h2>
+
+            <div class="couple-container">
+
+                <div class="person">
+                    <img src="./Images/groom.jpeg"
+                        alt="Kishore Kumar"
+                        class="couple-photo">
+
+                    <p class="person-label">THE GROOM</p>
+                    <h3>S. Kishore Kumar</h3>
+                    <p>DME BBA</p>
+                </div>
+
+                <div class="couple-heart">♥</div>
+
+                <div class="person">
+                    <img src="./Images/bride.jpeg"
+                        alt="Subashree"
+                        class="couple-photo">
+
+                    <p class="person-label">THE BRIDE</p>
+                    <h3>K. Subashree</h3>
+                    <p>M.Sc., M.Ed., NET</p>
+                </div>
+
+            </div>
+
+            <p class="couple-quote">
+                Two Souls. One Beautiful Beginning.
+            </p>
+
+        </div>
+
+        <section>
+          <p>
+            Adaiyapulam | With the Divine Blessings of Sri Ellayamman &amp; Lord
+            Murugan
+          </p>
+          <h2>Wedding Invitation</h2>
+          <p>
+            With immense joy and gratitude, we cordially invite you and your
+            beloved family
+          </p>
+          <p>to grace the auspicious occasion of the wedding of</p>
+          <p>S. Kishore Kumar, DME, BBA</p>
+          <p>The Director – Three Mount Impex Private Limited</p>
+          <p>Son of</p>
+          <p>Mr. G. Srinivasan Mudaliar</p>
+          <p>&amp; Mrs. S. Sridevi Srinivasan</p>
+          <p>Weds</p>
+          <p>K. Subashree, M.Sc., M.Ed., NET</p>
+          <p>Assistant Professor</p>
+          <p>Daughter of</p>
+          <p>Mr. M. Kannadasan Mudaliar</p>
+          <p>&amp; Mrs. K. Malathi Kannadasan</p>
+          <p>Friday, 12th February 2027</p>
+          <p>Auspicious Muhurtham · 6:00 AM to 7:30 AM</p>
+          <p>Kumbha Lagnam</p>
+          <p>Sri Serndhaiyan Mahal · Chennai – 600099</p>
+          <p>
+            We wholeheartedly invite you, along with your family and friends, to
+            join us on
+          </p>
+          <p>
+            this auspicious occasion and shower your blessings upon the
+            newlyweds as they
+          </p>
+          <p>embark on a beautiful journey of togetherness.</p>
+          <p>
+            Your gracious presence and blessings will make our celebration even
+            more
+          </p>
+          <p>memorable.</p>
+        </section>
+        <section>
+          <h2>Our Family Heritage</h2>
+          <p>Groom’s ancestors</p>
+          <p>Late G. Govindaraj Mudaliar &amp; Late G. Parvathi Ammal *</p>
+          <p>
+            Mrs. T. Bhuvaneswari Ammal  &amp;  Late T. Thayumanavanan Mudaliar *
+          </p>
+          <p>Bride’s ancestors</p>
+          <p>Muthukumara Swamy &amp; Late Saroja *</p>
+          <p>Late Rajagopal &amp; Late Ranjitham *</p>
+          <p>With love &amp; warm regards</p>
+          <p>Mr. G. Srinivasan Mudaliar &amp; Mrs. S. Sridevi Srinivasan</p>
+          <p>Mr. M. Kannadasan Mudaliar (Export Fabrics)</p>
+          <p>&amp; Mrs. K. Malathi Kannadasan</p>
+          <p>K. Aravind, B.E., MBA, Chennai</p>
+          <p>The Srinivasan &amp; Kannadasan Families</p>
+          <p>Eagerly awaiting your gracious presence</p>
+          <p>S. Dinesh Kumar DCE, B.Com</p>
+          <!-- <p>DCE, B.Com</p> -->
+          <p>Relatives, Friends &amp; Well-wishers</p>
+          <!-- <p>* Ancestral readings remain provisional.</p> -->
+        </section>
+        <section>
+          <h2>Our Beloved Relatives</h2>
+          <h3>Maternal uncle</h3>
+          <p>Mr. T. Anandan Mudaliar (S. Rly.) &amp; Mrs. A. Mala *</p>
+          <p>V. Manjula &amp; Late T. Venkatesan Mudaliar *</p>
+          <h3>Aunts</h3>
+          <p>S. Chitra &amp; Late Subramani *</p>
+          <p>P. Padmavathi Palani (Late)</p>
+          <h3>Elder Sisters &amp; Brothers-in-Law</h3>
+
+<p>
+    Mr. S. Ramesh Mudaliar (Saresh Nidhi Agro Foods)
+    &amp; Mrs. R. Sasikala
+</p>
+
+<p>
+    Mr. C. Senthil Kumar Mudaliar, MA, BL
+    (Advocate in High Court)
+    &amp; Mrs. S. Vidhya
+</p>
+
+<p>
+    Mr. Dhanasekar Mudaliar, CA
+    (Target Corp India Pvt Ltd)
+    &amp; Mrs. D. Kanchana, MCA
+</p>
+
+<h3>In-Laws</h3>
+
+<p>
+    Mr. V. Karthikeyan, BE (Movate Technology)
+    &amp; Mrs. K. Sangavai, BE, ME
+</p>
+          <p>
+            Mrs. M. Divya, BCA &amp; Mr. V. Muthukumaravel, BE (Lotus Foot Wear)
+            *
+          </p>
+          <p>A. Ragav, CA</p>
+          <p>A. Sanjeev, <span class="over">CA</span></p>
+        </section>
+        <section>
+          <h2>Our Little Stars</h2>
+          <p>R. Suresh Nidhi *</p>
+          <p>R. Kiran Nidhi *</p>
+          <p>S. Hiniya Sri *</p>
+          <p>S. Vinukarthik *</p>
+          <p>D. Rakshan Sai *</p>
+          <p>D. Mayuran Sai *</p>
+          <p>K. Anvika *</p>
+          <p>K. Yugansai *</p>
+          <p>M. Dharun *</p>
+          <p>M. Kavi Yazhini *</p>
+        </section>
+        <section>
+          <h2>Wedding Celebrations</h2>
+          <h3>Pandakkal</h3>
+          <p>10 February 2027 · From 5 AM</p>
+          <h3>Reception</h3>
+          <p>11 February 2027 · From 6 PM · DJ Music</p>
+          <h3>Muhurtham</h3>
+          <p>12 February 2027 · 6–7:30 AM · Kumbha Lagnam</p>
+        </section>
+      </div>
+      <div hidden="" id="ta">
+        <div class="couple-section">
+
+            <h2 class="couple-heading">மணமக்கள்</h2>
+
+            <div class="couple-container">
+
+                <div class="person">
+                    <img src="./Images/groom.jpeg"
+                        alt="கிஷோர் குமார்"
+                        class="couple-photo">
+
+                    <p class="person-label">மணமகன்</p>
+                    <h3>S. கிஷோர் குமார்</h3>
+                    <p>DME,BBA</p>
+                </div>
+
+                <div class="couple-heart">♥</div>
+
+                <div class="person">
+                    <img src="./Images/bride.jpeg"
+                        alt="சுபஸ்ரீ"
+                        class="couple-photo">
+
+                    <p class="person-label">மணமகள்</p>
+                    <h3>K. சுபஸ்ரீ</h3>
+                    <p>M.Sc., M.Ed., NET</p>
+                </div>
+
+            </div>
+
+            <p class="couple-quote">
+                இரு இதயங்கள் இணையும் இனிய தருணம்
+            </p>
+
+        </div>
+        <section>
+          <p>அடையாபுலம் ஸ்ரீ எல்லையம்மன் துணை</p>
+          <h2>திருமண அழைப்பிதழ்</h2>
+          <p>
+            அருள்மிகு ஸ்ரீ முருகப்பெருமான் திருவருள் துணைக்கொண்டு தங்களையும்
+            தங்கள் குடும்பத்தினரையும் அன்புடன் அழைக்கின்றோம்.
+          </p>
+          <h3>S. கிஷோர் குமார், DME, BBA</h3>
+          <p>The Director – Three Mount Impex Private Limited</p>
+          <p>
+            திரு. G. சீனிவாசன் முதலியார் &amp; திருமதி S. ஸ்ரீதேவி சீனிவாசன்
+            ஆகியோரின் மூத்த மகன்
+          </p>
+          <p>மணமகன்</p>
+          <h3>K. சுபஸ்ரீ, M.Sc., M.Ed., NET</h3>
+          <p>Assistant Professor</p>
+          <p>
+            திரு. M. கண்ணதாசன் முதலியார் &amp; திருமதி K. மாலதி கண்ணதாசன்
+            ஆகியோரின் மகள்
+          </p>
+          <p>12.02.2027 வெள்ளிக்கிழமை</p>
+          <p>காலை 6.00 முதல் 7.30 மணிக்குள் · கும்ப லக்கினம்</p>
+          <p>ஸ்ரீ சேர்ந்தையன் மஹால், சென்னை – 600099</p>
+          <p>
+            தாங்கள் சுற்றமும் நட்பும் சூழ வருகை தந்து மணமக்களை வாழ்த்தியருளுமாறு
+            அன்புடன் அழைக்கின்றோம்.
+          </p>
+        </section>
+        <section>
+          <h2>குடும்பப் பாரம்பரியம்</h2>
+          <h3>மணமகன் முன்னோர்</h3>
+          <p>லேட் G. கோவிந்தராஜ் முதலியார் &amp; லேட் G. பார்வதி அம்மாள் *</p>
+          <p>
+            திருமதி T. புவனேஸ்வரி அம்மாள் &amp; லேட் T. தாயுமானவன் முதலியார் *
+          </p>
+          <h3>மணமகள் முன்னோர்</h3>
+          <p>முத்துக்குமார சுவாமி &amp; லேட் சரோஜா *</p>
+          <p>லேட் ராஜகோபால் &amp; லேட் ரஞ்சிதம் *</p>
+          <h3>அன்புடன் அழைக்கும்</h3>
+          <p>
+            திரு. G. சீனிவாசன் முதலியார் &amp; திருமதி S. ஸ்ரீதேவி சீனிவாசன்
+          </p>
+          <p>திரு. M. கண்ணதாசன் முதலியார் (Export Fabrics)</p>
+          <p>&amp; திருமதி K. மாலதி கண்ணதாசன்</p>
+          <p>K. அரவிந்த், B.E., MBA, சென்னை</p>
+          <p>சீனிவாசன் மற்றும் கண்ணதாசன் குடும்பத்தினர்</p>
+          <h3>தங்களை அன்புடன் எதிர்நோக்கும்</h3>
+          <p>S. தினேஷ் குமார், DCE, B.Com</p>
+          <p>உற்றார், உறவினர் மற்றும் நண்பர்கள்</p>
+          <small>* பெயர்கள் சரிபார்க்கப்பட வேண்டும்.</small>
+        </section>
+        <section>
+          <h2>உற்றார் உறவினர்கள்</h2>
+          <h3>தாய்மாமன்</h3>
+          <p>திரு. T. ஆனந்தன் முதலியார் (S. Rly.) &amp; திருமதி A. மாலா *</p>
+          <p>V. மஞ்சுளா &amp; லேட் T. வெங்கடேசன் முதலியார் *</p>
+          <h3>அத்தை</h3>
+          <p>S. சித்ரா &amp; லேட் சுப்பிரமணி *</p>
+          <p>P. பத்மாவதி பழனி (Late)</p>
+          <!-- <h3>அக்கா, மாமா</h3> -->
+          <!-- <p>திரு. S. ரமேஷ் முதலியார் &amp; திருமதி R. சசிகலா *</p>
+          <p>
+            திரு. C. செந்தில் குமார் முதலியார், MA, BL (உயர் நீதிமன்ற
+            வழக்கறிஞர்) &amp; திருமதி S. வித்யா *
+          </p>
+          <p>திரு. தனசேகர் முதலியார், CA &amp; திருமதி D. காஞ்சனா, MCA *</p>
+          <h3>மைத்துனர்</h3>
+          <p>
+            திரு. V. கார்த்திகேயன், BE (Movate Technology) &amp; திருமதி K.
+            சங்கீதா, ME *
+          </p>
+          <p>
+            திருமதி M. திவ்யா, BCA &amp; திரு. V. முத்துக்குமாரவேல், BE (Lotus
+            Foot Wear) *
+          </p> -->
+
+          <h3>அக்கா மற்றும் அத்தான்கள்</h3>
+
+<p>
+    திரு. S. ரமேஷ் முதலியார் (Saresh Nidhi Agro Foods)
+    &amp; திருமதி R. சசிகலா
+</p>
+
+<p>
+    திரு. C. செந்தில் குமார் முதலியார், MA, BL
+    (உயர்நீதிமன்ற வழக்கறிஞர்)
+    &amp; திருமதி S. வித்யா
+</p>
+
+<p>
+    திரு. தனசேகர் முதலியார், CA
+    (Target Corporation India Private Limited)
+    &amp; திருமதி D. காஞ்சனா, MCA
+</p>
+
+<h3>மைத்துனர் மற்றும் மைத்துனிகள்</h3>
+
+<p>
+    திரு. V. கார்த்திகேயன், BE
+    (Movate Technology)
+    &amp; திருமதி K. சங்கவை, BE, ME
+</p>
+
+
+
+
+          <p>A. ராகவ், CA</p>
+          <p>A. சஞ்சீவ், <span class="over">CA</span></p>
+        </section>
+        <section>
+          <h2>குட்டீஸ்</h2>
+          <p>R. சுரேஷ் நிதி *</p>
+          <p>R. கிரண் நிதி *</p>
+          <p>S. ஹினியா ஸ்ரீ *</p>
+          <p>S. வினுகார்த்திக் *</p>
+          <p>D. ரக்ஷன் சாய் *</p>
+          <p>D. மயூரன் சாய் *</p>
+          <p>K. அன்விகா *</p>
+          <p>K. யுகன்சாய் *</p>
+          <p>M. தருண் *</p>
+          <p>M. கவி யாழினி *</p>
+          <small>பெயர்கள் சரிபார்க்கப்பட வேண்டும்.</small>
+        </section>
+        <section>
+          <h2>நிகழ்ச்சி நிரல்</h2>
+          <h3>பந்தக்கால்</h3>
+          <p>10.02.2027 · காலை 5 மணி முதல்</p>
+          <h3>மணமக்கள் அழைப்பு</h3>
+          <p>11.02.2027 · மாலை 6 மணி முதல் · DJ இசை</p>
+          <h3>சுபமுகூர்த்தம்</h3>
+          <p>12.02.2027 · காலை 6.00 – 7.30 · கும்ப லக்கினம்</p>
+        </section>
+      </div>
+
+
+
+
+<!-- Full Screen Photo Viewer -->
+
+<div id="photoViewer" class="photo-viewer" hidden>
+
+    <button
+        id="closePhotoViewer"
+        class="close-viewer"
+        aria-label="Close photograph"
+    >
+        &times;
+    </button>
+
+    <img id="fullPhoto" alt="Wedding memory">
+
+</div>
+
+
+
+
+      <section>
+        <h2 data-en="Sri Serndhaiyan Mahal" data-ta="ஸ்ரீ சேர்ந்தையன் மஹால்">
+          Sri Serndhaiyan Mahal
+        </h2>
+        <p data-en="Chennai – 600099" data-ta="சென்னை – 600099">
+          Chennai – 600099
+        </p>
+        <a
+          class="action"
+          data-en="Google Maps directions"
+          data-ta="வழிகாட்டி – Google Maps"
+          href="https://maps.app.goo.gl/aDaFheBnndMgfRXP8"
+          >Google Maps directions</a
+        >
+      </section>
+
+      <button
+        data-en="Share on WhatsApp"
+        data-ta="WhatsApp மூலம் பகிரவும்"
+        id="share"
+      >
+        Share on WhatsApp
+      </button>
+    </main>
+    <footer>
+      Forever Invitation · One invitation. A lifetime of memories.
+    </footer>
+      <!-- DK E-Invites Advertisement -->
+
+<footer class="dk-advertisement">
+
+    <div class="dk-divider">
+        ❦ ───────── ❦ ───────── ❦
+    </div>
+
+    <p class="dk-credit">
+        DESIGNED & DEVELOPED BY
+    </p>
+
+    <a href="https://www.instagram.com/dk.einvites/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="dk-logo-link"
+       aria-label="DK E-Invites Instagram">
+
+        <div class="dk-logo">
+            <span>DK</span>
+            <small>E-INVITES</small>
+        </div>
+
+    </a>
+
+    <h2>DK E-Invites</h2>
+
+    <p class="dk-tagline">
+        One Link. A Lifetime of Memories.
+    </p>
+
+    <p class="dk-description">
+        Make your special occasions unforgettable
+        with personalized digital invitations.
+    </p>
+
+    <a href="https://www.instagram.com/dk.einvites/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="dk-instagram">
+
+        <svg width="22" height="22"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2">
+
+            <rect x="2" y="2"
+                  width="20" height="20"
+                  rx="5"/>
+
+            <circle cx="12" cy="12" r="4"/>
+
+            <circle cx="18" cy="6" r="1"
+                    fill="currentColor"/>
+
+        </svg>
+
+        Follow us on Instagram
+
+    </a>
+
+    <p class="dk-username">@dk.einvites</p>
+
+    <p class="dk-copyright">
+        © 2027 DK E-Invites. All Rights Reserved.
+    </p>
+
+</footer>
+
+    <script>
+
+        // Always open invitation from the top
+
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+
+window.addEventListener("pageshow", function () {
+    window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: "instant"
+    });
+});
+
+
+
+        let currentLanguage = "en";
+
+        const music = document.getElementById("music"),
+            enter = document.getElementById("enter"),
+            door = document.getElementById("door"),
+            count = document.getElementById("count"),
+            share = document.getElementById("share"),
+            weddingMusic = document.getElementById("weddingMusic");
+
+        // ==============================
+        // WEDDING BACKGROUND MUSIC
+        // ==============================
+
+        weddingMusic.volume = 0.5;
+        weddingMusic.loop = true;
+
+        function updateMusic() {
+            const isPlaying = !weddingMusic.paused;
+
+            music.textContent =
+                currentLanguage === "ta"
+                    ? isPlaying
+                        ? "⏸ இசையை நிறுத்து"
+                        : "♫ இசையை இயக்கு"
+                    : isPlaying
+                        ? "⏸ Pause Music"
+                        : "♫ Play Music";
+        }
+
+        async function playWeddingMusic() {
+            try {
+                await weddingMusic.play();
+                updateMusic();
+            } catch (error) {
+                console.error("Music playback failed:", error);
+                updateMusic();
+            }
+        }
+
+        function toggleWeddingMusic() {
+            if (weddingMusic.paused) {
+                playWeddingMusic();
+            } else {
+                weddingMusic.pause();
+                updateMusic();
+            }
+        }
+
+        weddingMusic.addEventListener("play", updateMusic);
+        weddingMusic.addEventListener("pause", updateMusic);
+        weddingMusic.addEventListener("ended", updateMusic);
+
+        weddingMusic.addEventListener("error", () => {
+            console.error(
+                "Unable to load Wedding_song.m4a",
+                weddingMusic.error
+            );
+        });
+
+        music.onclick = toggleWeddingMusic;
+
+        // ==============================
+        // LANGUAGE SWITCHING
+        // ==============================
+
+        function setLanguage(l) {
+            document.getElementById("en").hidden = l !== "en";
+            document.getElementById("ta").hidden = l !== "ta";
+
+            document.documentElement.lang = l;
+            currentLanguage = l;
+
+            document
+                .querySelectorAll("[data-language]")
+                .forEach((b) => {
+                    b.setAttribute(
+                        "aria-pressed",
+                        String(b.dataset.language === l)
+                    );
+                });
+
+            document
+                .querySelectorAll("[data-en]")
+                .forEach((e) => {
+                    if (e.dataset[l] !== undefined) {
+                        e.textContent = e.dataset[l];
+                    }
+                });
+
+            updateMusic();
+            tick();
+        }
+
+        document
+            .querySelectorAll("[data-language]")
+            .forEach((b) => {
+                b.addEventListener("click", () => {
+                    setLanguage(b.dataset.language);
+                });
+            });
+
+        // ==============================
+        // ROYAL INVITATION OPENING
+        // ==============================
+
+        enter.onclick = () => {
+
+
+                    window.scrollTo({
+                        top: 0,
+                        left: 0,
+                        behavior: "instant"
+                    });
+
+            // Start actual wedding BGM
+            playWeddingMusic();
+
+            // Open royal doors
+            door.classList.add("open");
+
+            setTimeout(() => {
+                door.hidden = true;
+            }, 1400);
+
+            // Falling flower petals
+            for (let i = 0; i < 24; i++) {
+
+                let x = document.createElement("span");
+
+                x.className = "petal";
+                x.textContent = "❀";
+
+                x.style.left =
+                    Math.random() * 100 + "vw";
+
+                x.style.animationDelay =
+                    Math.random() * 2 + "s";
+
+                document.body.append(x);
+
+                setTimeout(() => {
+                    x.remove();
+                }, 7500);
+            }
+        };
+
+
+
+        // ==============================
+        // LIVE WEDDING COUNTDOWN
+        // ==============================
+
+      
+function tick() {
+
+    const weddingStart = new Date(
+        "2027-02-12T06:00:00+05:30"
+    );
+
+    const weddingEnd = new Date(
+        "2027-02-12T07:30:00+05:30"
+    );
+
+    const now = new Date();
+    const isTamil = currentLanguage === "ta";
+
+    // BEFORE WEDDING
+
+    if (now < weddingStart) {
+
+        const seconds = Math.ceil(
+            (weddingStart - now) / 1000
+        );
+
+        const days = Math.floor(seconds / 86400);
+        const hours = Math.floor(seconds / 3600) % 24;
+        const minutes = Math.floor(seconds / 60) % 60;
+        const secs = seconds % 60;
+
+        count.innerHTML = `
+            <div class="lifetime-counter">
+
+                <h2>
+                    ${isTamil
+                        ? "திருமண நாளை நோக்கி"
+                        : "Counting Down to Forever"}
+                </h2>
+
+                <div class="time-grid">
+
+                    ${timeBox(days,
+                        isTamil ? "நாட்கள்" : "Days")}
+
+                    ${timeBox(hours,
+                        isTamil ? "மணி" : "Hours")}
+
+                    ${timeBox(minutes,
+                        isTamil ? "நிமிடம்" : "Minutes")}
+
+                    ${timeBox(secs,
+                        isTamil ? "நொடி" : "Seconds")}
+
+                </div>
+
+            </div>
+        `;
+    }
+
+    // DURING WEDDING
+
+    else if (now < weddingEnd) {
+
+        count.innerHTML = `
+            <div class="lifetime-counter">
+
+                <div class="wedding-heart">❦</div>
+
+                <h2>
+                    ${isTamil
+                        ? "மங்களகரமான தருணம்"
+                        : "The Sacred Moment"}
+                </h2>
+
+                <p>
+                    ${isTamil
+                        ? "திருமண விழா நடைபெறும் நேரம்"
+                        : "Wedding Ceremony in Progress"}
+                </p>
+
+            </div>
+        `;
+    }
+
+    // AFTER WEDDING
+
+    else {
+
+        count.innerHTML = `
+            <div class="married-celebration">
+
+                <div class="celebration-decoration">
+                    ❦ ───────── ❦ ───────── ❦
+                </div>
+
+                <div class="celebration-heart">
+                    ♡
+                </div>
+
+                <h2>
+                    ${isTamil
+                        ? "மனமார்ந்த வாழ்த்துகள்!"
+                        : "Congratulations!"}
+                </h2>
+
+                <h3 class="celebration-names">
+                    ${isTamil
+                        ? "கிஷோர் குமார் & சுபஸ்ரீ"
+                        : "Kishore & Subashree"}
+                </h3>
+
+                <h3 class="celebration-wish">
+                    ${isTamil
+                        ? "இனிய திருமண வாழ்க்கை வாழ்த்துகள்"
+                        : "Happy Married Life"}
+                </h3>
+
+                <p>
+                    ${isTamil
+                        ? "உங்கள் இல்லற வாழ்க்கை அன்பும் மகிழ்ச்சியும் நிறைந்து இனிதே அமைய வாழ்த்துகிறோம்."
+                        : "May your journey together be filled with endless love, happiness and beautiful memories."}
+                </p>
+
+                <div class="celebration-decoration">
+                    ❦ ───────── ❦
+                </div>
+
+                <h2>
+                    ${isTamil
+                        ? "மனமார்ந்த நன்றிகள்!"
+                        : "Thank You!"}
+                </h2>
+
+                <p>
+                    ${isTamil
+                        ? "எங்கள் திருமண விழாவில் கலந்து கொண்டு அன்பும் ஆசீர்வாதமும் வழங்கிய அனைவருக்கும் மனமார்ந்த நன்றிகள்."
+                        : "Thank you for joining us on our special day and showering us with your love and blessings. Your presence made our celebration truly memorable."}
+                </p>
+
+                <p class="celebration-love">
+                    ${isTamil
+                        ? "அன்புடனும் நன்றியுடனும்"
+                        : "With Love & Gratitude"}
+                </p>
+
+                <h3>
+                    ${isTamil
+                        ? "சீனிவாசன் மற்றும் கண்ணதாசன் குடும்பத்தினர்"
+                        : "The Srinivasan & Kannadasan Families"}
+                </h3>
+
+                <div class="celebration-decoration">
+                    ❦
+                </div>
+
+            </div>
+        `;
+    }
+
+    // Hide memories and photos after wedding
+
+    const afterWedding = now >= weddingEnd;
+
+    const memories = document.getElementById(
+        "lifetimeMemories"
+    );
+
+    if (memories) {
+        memories.hidden = afterWedding;
+    }
+
+    document.querySelectorAll(".couple-section")
+        .forEach(section => {
+            section.hidden = afterWedding;
+        });
+}
+
+
+        tick();
+        setInterval(tick, 1000);
+
+        // ==============================
+        // WHATSAPP SHARING
+        // ==============================
+
+        share.onclick = () => {
+
+            let url = location.protocol.startsWith("http")
+                ? "\n" + location.href
+                : "";
+
+            let message =
+                currentLanguage === "ta"
+                    ? "கிஷோர் குமார் & சுபஸ்ரீ திருமண அழைப்பிதழ்\n12 பிப்ரவரி 2027\nஸ்ரீ சேர்ந்தையன் மஹால், சென்னை"
+                    : "Wedding Invitation\nKishore Kumar & Subashree\n12 February 2027\nSri Serndhaiyan Mahal, Chennai";
+
+            window.open(
+                "https://wa.me/?text=" +
+                encodeURIComponent(message + url),
+                "_blank",
+                "noopener"
+            );
+        };
+
+        // ==============================
+        // INITIALIZE WEBSITE
+        // ==============================
+
+        setLanguage("en");
+        updateMusic();
+
+
+
+
+
+
+
+
+
+
+
+
+
+// =====================================
+// DK E-INVITES LIFETIME MEMORIES
+// =====================================
+
+const memoriesWeddingStart = new Date(
+    "2026-12-13T10:46:00+05:30"
+);
+
+const memoriesWeddingEnd = new Date(
+    "2026-12-13T10:46:00+05:30"
+);
+
+const weddingPhotos = [
+    "./Images/wedding_1.jpeg",
+    "./Images/wedding_2.jpeg",
+    "./Images/wedding_3.jpeg",
+    "./Images/wedding_4.jpeg",
+    "./Images/wedding_5.jpeg",
+    "./Images/wedding_6.jpeg"
+];
+
+let galleryLoaded = false;
+let coverMode = "";
+
+
+// LOAD WEDDING PHOTOGRAPHS
+
+function loadWeddingGallery() {
+
+    if (galleryLoaded) return;
+
+    galleryLoaded = true;
+
+    const gallery =
+        document.getElementById("weddingGallery");
+
+    const pending =
+        document.getElementById("galleryPending");
+
+    weddingPhotos.forEach((path, index) => {
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+        button.hidden = true;
+
+        button.setAttribute(
+            "aria-label",
+            `View wedding photograph ${index + 1}`
+        );
+
+        const img = document.createElement("img");
+
+        img.alt = `Wedding memory ${index + 1}`;
+        img.loading = "lazy";
+
+        img.onload = () => {
+            button.hidden = false;
+            pending.hidden = true;
+        };
+
+        img.onerror = () => {
+            button.remove();
+        };
+
+        button.onclick = () => {
+            openWeddingPhoto(path);
+        };
+
+        button.appendChild(img);
+        gallery.appendChild(button);
+
+        img.src = path;
+
+    });
+}
+
+
+// FULL SCREEN PHOTO VIEWER
+
+function openWeddingPhoto(path) {
+
+    document.getElementById("fullPhoto").src = path;
+
+    document.getElementById("photoViewer").hidden = false;
+}
+
+function closeWeddingPhoto() {
+
+    document.getElementById("photoViewer").hidden = true;
+}
+
+document.getElementById("closePhotoViewer")
+    .addEventListener("click", closeWeddingPhoto);
+
+document.getElementById("photoViewer")
+    .addEventListener("click", (event) => {
+
+        if (event.target.id === "photoViewer") {
+            closeWeddingPhoto();
+        }
+
+    });
+
+document.addEventListener("keydown", (event) => {
+
+    if (event.key === "Escape") {
+        closeWeddingPhoto();
+    }
+
+});
+
+
+// UPDATE TEXT HELPER
+
+function memoryText(id, text) {
+
+    const element = document.getElementById(id);
+
+    if (element && element.textContent !== text) {
+        element.textContent = text;
+    }
+}
+
+
+// CHANGE MAIN COUPLE PHOTOGRAPH
+
+function updateMemoryCover(afterWedding) {
+
+    const mode = afterWedding ? "married" : "before";
+
+    if (coverMode === mode) return;
+
+    coverMode = mode;
+
+    const cover = document.getElementById("memoryCover");
+
+    cover.hidden = true;
+
+    cover.onload = () => {
+        cover.hidden = false;
+    };
+
+    cover.onerror = () => {
+
+        // Use the pre-wedding photograph
+        // until the wedding photograph is available.
+
+        if (cover.dataset.fallback !== "true") {
+
+            cover.dataset.fallback = "true";
+            cover.src = "./Images/couple.jpg";
+
+        } else {
+
+            cover.hidden = true;
+
+        }
+    };
+
+    cover.dataset.fallback =
+        afterWedding ? "false" : "true";
+
+    cover.src = afterWedding
+        ? "./Images/Wedding/wedding_couple.jpg"
+        : "./Images/couple.jpg";
+}
+
+
+// AUTOMATIC WEBSITE TRANSFORMATION
+
+function updateLifetimeMemories() {
+
+    const now = new Date();
+
+    const afterWedding =
+        now >= memoriesWeddingEnd;
+
+    const isTamil =
+        currentLanguage === "ta";
+
+    document.getElementById("marriedMessage")
+        .hidden = !afterWedding;
+
+    document.getElementById("weddingGallerySection")
+        .hidden = !afterWedding;
+
+    updateMemoryCover(afterWedding);
+
+
+    // BEFORE THE WEDDING
+
+    if (!afterWedding) {
+
+        memoryText(
+            "memoriesTitle",
+            isTamil
+                ? "எங்கள் இனிய நினைவுகள்"
+                : "Our Beautiful Memories"
+        );
+
+        memoryText(
+            "memoriesSubtitle",
+            isTamil
+                ? "ஒவ்வொரு தருணமும் ஓர் அழகிய நினைவு."
+                : "Every moment tells a beautiful story."
+        );
+
+        return;
+    }
+
+
+    // AFTER THE WEDDING
+
+    memoryText(
+        "memoriesTitle",
+        isTamil
+            ? "எங்கள் திருமண நினைவுகள்"
+            : "Our Lifetime Memories"
+    );
+
+    memoryText(
+        "memoriesSubtitle",
+        isTamil
+            ? "என்றும் மறக்க முடியாத இனிய தருணங்கள்."
+            : "A beautiful beginning. A lifetime of love."
+    );
+
+    memoryText(
+        "marriedTitle",
+        isTamil
+            ? "இனிய இல்லற வாழ்க்கை"
+            : "Happily Married!"
+    );
+
+    memoryText(
+        "marriedNames",
+        isTamil
+            ? "கிஷோர் குமார் & சுபஸ்ரீ"
+            : "Kishore & Subashree"
+    );
+
+    memoryText(
+        "marriedSince",
+        isTamil
+            ? "12 பிப்ரவரி 2027 முதல்"
+            : "Together Since 12 February 2027"
+    );
+
+    memoryText(
+        "journeyTitle",
+        isTamil
+            ? "எங்கள் இனிய பயணம்"
+            : "Our Beautiful Journey"
+    );
+
+    memoryText(
+        "yearsLabel",
+        isTamil ? "ஆண்டுகள்" : "Years"
+    );
+
+    memoryText(
+        "monthsLabel",
+        isTamil ? "மாதங்கள்" : "Months"
+    );
+
+    memoryText(
+        "daysLabel",
+        isTamil ? "நாட்கள்" : "Days"
+    );
+
+    memoryText(
+        "marriedThanks",
+        isTamil
+            ? "எங்கள் திருமண விழாவில் கலந்து கொண்டு வாழ்த்திய அனைவருக்கும் மனமார்ந்த நன்றிகள்."
+            : "Thank you for being a part of our beautiful beginning."
+    );
+
+    memoryText(
+        "marriedQuote",
+        isTamil
+            ? "எங்கள் இனிய பயணம் இப்போதுதான் தொடங்கியுள்ளது."
+            : "The wedding is over, but our story has just begun."
+    );
+
+    memoryText(
+        "galleryTitle",
+        isTamil
+            ? "எங்கள் திருமணப் புகைப்படங்கள்"
+            : "Our Wedding Memories"
+    );
+
+    memoryText(
+        "gallerySubtitle",
+        isTamil
+            ? "காலத்தால் அழியாத இனிய நினைவுகள்."
+            : "Moments captured. Memories treasured forever."
+    );
+
+    memoryText(
+        "galleryPending",
+        isTamil
+            ? "திருமணப் புகைப்படங்கள் விரைவில் பதிவேற்றப்படும்."
+            : "Our wedding photographs will be added soon."
+    );
+
+
+    // MARRIAGE DURATION COUNTER
+    // Uses the previously added marriageDuration function.
+
+    const duration = marriageDuration(
+        memoriesWeddingStart,
+        now
+    );
+
+    memoryText(
+        "marriedYears",
+        String(duration.years).padStart(2, "0")
+    );
+
+    memoryText(
+        "marriedMonths",
+        String(duration.months).padStart(2, "0")
+    );
+
+    memoryText(
+        "marriedDays",
+        String(duration.days).padStart(2, "0")
+    );
+
+    loadWeddingGallery();
+}
+
+
+// INITIALIZE LIFETIME MEMORIES
+
+updateLifetimeMemories();
+
+setInterval(updateLifetimeMemories, 1000);
+
+
+      
+
+
+    </script>
+
+    
+
+  </body>
+</html>
