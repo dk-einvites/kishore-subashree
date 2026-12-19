@@ -1,13 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Kishore Kumar &amp; Subashree | Wedding</title>
-    <style>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Kishore Kumar &amp; Subasri | Wedding</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&amp;family=Great+Vibes&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;family=Noto+Serif+Tamil:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
       * {
         box-sizing: border-box;
-      }
+      } 
 
       body {
         margin: 0;
@@ -599,242 +603,7 @@
 
 
 
-/* ==================================
-   DK E-INVITES - LIFETIME MEMORIES
-   ================================== */
-
-.memories-section {
-    max-width: 850px;
-    margin: 40px auto;
-    padding: 40px 20px;
-    box-sizing: border-box;
-
-    background: rgba(255, 253, 245, 0.94);
-    border: 1px solid #B59B60;
-    border-radius: 25px;
-
-    text-align: center;
-    color: #315A47;
-
-    box-shadow: 0 10px 35px #315a4715;
-}
-
-.memories-section [hidden],
-.photo-viewer[hidden] {
-    display: none !important;
-}
-
-.memories-decoration {
-    color: #B59B60;
-    font-size: 20px;
-    margin: 20px 0;
-}
-
-.memories-section h2 {
-    color: #315A47;
-    font-size: 32px;
-    margin: 20px 0;
-}
-
-.memories-section h3 {
-    color: #315A47;
-    font-size: 24px;
-}
-
-.memories-section p {
-    line-height: 1.8;
-}
-
-.memory-cover img {
-    display: block;
-    width: 100%;
-    max-width: 650px;
-    max-height: 600px;
-
-    object-fit: contain;
-
-    margin: 30px auto;
-    border: 3px solid #B59B60;
-    border-radius: 20px;
-    box-sizing: border-box;
-
-    box-shadow: 0 10px 25px #0002;
-}
-
-.memory-heart {
-    font-size: 55px;
-    color: #B59B60;
-    animation: memoryHeartbeat 2s infinite;
-}
-
-.marriage-counter {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 12px;
-    max-width: 450px;
-    margin: 30px auto;
-}
-
-.marriage-box {
-    background: linear-gradient(
-        145deg,
-        #FFFDF5,
-        #E5EBDF
-    );
-
-    border: 1px solid #B59B60;
-    border-radius: 15px;
-    padding: 22px 8px;
-
-    box-shadow: 0 5px 15px #315a4715;
-}
-
-.marriage-box span {
-    display: block;
-    color: #315A47;
-    font-size: 38px;
-    font-weight: bold;
-    font-variant-numeric: tabular-nums;
-}
-
-.marriage-box small {
-    display: block;
-    color: #85785B;
-    margin-top: 8px;
-    font-size: 13px;
-}
-
-.memory-quote {
-    color: #85785B;
-    font-style: italic;
-    font-size: 18px;
-}
-
-.wedding-gallery {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
-    margin: 30px auto;
-}
-
-.wedding-gallery button {
-    display: block;
-    padding: 0;
-    background: transparent;
-    border: 0;
-    cursor: pointer;
-}
-
-.wedding-gallery img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    box-sizing: border-box;
-
-    border: 2px solid #B59B60;
-    border-radius: 15px;
-
-    transition: transform 0.4s ease;
-}
-
-.wedding-gallery img:hover {
-    transform: scale(1.03);
-}
-
-#galleryPending {
-    color: #85785B;
-    font-style: italic;
-    padding: 20px;
-}
-
-.photo-viewer {
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.94);
-    z-index: 99999;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    padding: 20px;
-    box-sizing: border-box;
-}
-
-.photo-viewer img {
-    max-width: 95%;
-    max-height: 85vh;
-    object-fit: contain;
-    border-radius: 10px;
-}
-
-.close-viewer {
-    position: absolute;
-    top: 15px;
-    right: 25px;
-
-    color: white;
-    background: transparent;
-    border: none;
-
-    font-size: 45px;
-    cursor: pointer;
-}
-
-@keyframes memoryHeartbeat {
-    0%, 100% {
-        transform: scale(1);
-    }
-
-    50% {
-        transform: scale(1.15);
-    }
-}
-
-@media (max-width: 600px) {
-
-    .memories-section {
-        padding: 25px 12px;
-        margin: 25px 10px;
-    }
-
-    .memories-section h2 {
-        font-size: 25px;
-    }
-
-    .memories-section h3 {
-        font-size: 20px;
-    }
-
-    .marriage-counter {
-        gap: 7px;
-    }
-
-    .marriage-box span {
-        font-size: 28px;
-    }
-
-    .marriage-box small {
-        font-size: 11px;
-    }
-
-    .wedding-gallery {
-        gap: 8px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .memory-heart {
-        animation: none;
-    }
-
-    .wedding-gallery img {
-        transition: none;
-    }
-}
-
-      .time-grid {
+.time-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 10px;
@@ -866,501 +635,833 @@
 }
 
 
+/* Special Invitation - Dinesh Kumar */
 
-    </style>
-  </head>
-<audio id="weddingMusic" loop preload="auto">
-    <source src="./Music/Wedding_song.m4a" type="audio/mp4">
+.special-invitation {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #FFFDF5,
+        #E5EBDF
+    );
+
+    border: 2px solid #B59B60;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #315A4720;
+}
+
+.special-invitation .special-decoration {
+    color: #B59B60;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.special-invitation .special-heading {
+    color: #315A47;
+    font-size: 18px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+.special-invitation .special-name {
+    color: #315A47;
+    font-size: clamp(26px, 6vw, 36px);
+    font-weight: bold;
+    margin: 15px 0 5px;
+    letter-spacing: 1px;
+}
+
+.special-invitation .special-qualification {
+    color: #85785B;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 8px 0 20px;
+}
+
+
+
+
+/* ========================================
+   DK E-INVITES
+   PREMIUM WEDDING TYPOGRAPHY
+   ======================================== */
+
+.premium-invitation {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 45px 20px;
+    box-sizing: border-box;
+    text-align: center;
+    color: #315A47;
+    font-family: 'Lora', serif;
+}
+
+.premium-invitation p {
+    line-height: 1.8;
+}
+
+/* Decorative elements */
+
+.invitation-ornament {
+    color: #B59B60;
+    font-size: 22px;
+    margin: 25px 0;
+}
+
+/* Divine blessings */
+
+.premium-invitation .divine-heading {
+    font-size: 13px;
+    font-style: italic;
+    color: #85785B;
+    margin: 5px 0;
+}
+
+.premium-invitation .divine-name {
+    font-size: 17px;
+    font-weight: 600;
+    color: #315A47;
+    margin: 10px 0 30px;
+}
+
+/* Main invitation heading */
+
+.premium-invitation .invitation-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(24px, 5vw, 34px);
+    font-weight: 600;
+    color: #9C8146;
+    letter-spacing: 2px;
+    margin: 25px 0;
+}
+
+/* Invitation paragraphs */
+
+.premium-invitation .invitation-intro {
+    max-width: 620px;
+    margin: 25px auto;
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    line-height: 1.9;
+    font-style: italic;
+    color: #52665A;
+}
+
+/* Bride and groom */
+
+.person-block {
+    padding: 30px 0;
+}
+
+.premium-invitation .royal-label {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #9C8146;
+    margin: 12px 0;
+}
+
+/* Highest visual priority */
+
+.premium-invitation .royal-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 7vw, 56px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+    color: #244636;
+    margin: 12px 0 5px;
+}
+
+/* Qualifications */
+
+.premium-invitation .royal-degree {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #9C8146;
+    margin: 5px 0;
+}
+
+/* Professional information */
+
+.premium-invitation .royal-profession {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #52665A;
+    margin: 8px 0;
+}
+
+/* Parents */
+
+.premium-invitation .relationship-label {
+    font-size: 13px;
+    font-style: italic;
+    color: #85785B;
+    margin: 25px 0 10px;
+}
+
+.premium-invitation .parent-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(20px, 4vw, 25px);
+    font-weight: 600;
+    color: #315A47;
+    line-height: 1.5;
+    margin: 5px 0;
+}
+
+.gold-ampersand {
+    display: block;
+    color: #B59B60;
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+/* Weds calligraphy */
+
+.weds-block {
+    margin: 10px 0;
+}
+
+.premium-invitation .weds-text {
+    font-family: 'Great Vibes', cursive;
+    font-size: 52px;
+    font-weight: 400;
+    color: #B59B60;
+}
+
+/* Wedding date */
+
+.royal-date-block {
+    padding: 25px 10px;
+    margin: 25px auto;
+    border-top: 1px solid #B59B60;
+    border-bottom: 1px solid #B59B60;
+}
+
+.premium-invitation .royal-date {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(30px, 6vw, 42px);
+    font-weight: 700;
+    color: #315A47;
+    margin: 15px 0 5px;
+}
+
+.premium-invitation .royal-day {
+    font-size: 15px;
+    color: #85785B;
+}
+
+.premium-invitation .royal-time {
+    font-size: 21px;
+    font-weight: 600;
+    color: #315A47;
+}
+
+.premium-invitation .royal-venue {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #315A47;
+    margin: 10px 0;
+}
+
+/* Family section typography */
+
+.family-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(22px, 5vw, 28px);
+    font-weight: 600;
+    color: #9C8146;
+    margin: 40px 0 25px;
+    text-align: center;
+}
+
+.family-category {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #315A47;
+    margin: 30px 0 15px;
+    text-align: center;
+}
+
+.relative-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #315A47;
+    margin: 8px 0;
+    text-align: center;
+}
+
+.relative-details {
+    display: block;
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    font-weight: 400;
+    font-style: italic;
+    color: #85785B;
+    margin: 4px 0;
+}
+
+.relative-block {
+    margin: 20px auto;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Dinesh Kumar - Special Invitation */
+
+.special-invitation .special-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(28px, 6vw, 38px);
+    font-weight: 700;
+    color: #244636;
+}
+
+.special-invitation .special-heading {
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    font-style: italic;
+}
+
+.special-invitation .special-qualification {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    color: #9C8146;
+}
+
+/* ========================================
+   TAMIL TYPOGRAPHY
+   ======================================== */
+
+.tamil-invitation,
+.tamil-invitation h2,
+.tamil-invitation h3,
+.tamil-invitation p,
+.tamil-invitation span,
+#ta .family-title,
+#ta .family-category,
+#ta .relative-name,
+#ta .relative-details,
+#ta .special-invitation h2,
+#ta .special-invitation p {
+    font-family: 'Noto Serif Tamil', serif;
+    letter-spacing: normal;
+}
+
+.tamil-invitation .royal-name {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: clamp(26px, 5vw, 40px);
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.tamil-invitation .invitation-title {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: clamp(23px, 5vw, 30px);
+}
+
+.tamil-invitation .parent-name {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.tamil-invitation .weds-text {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.tamil-invitation .royal-label {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 16px;
+    letter-spacing: normal;
+}
+
+.tamil-invitation .royal-venue {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 24px;
+}
+
+.tamil-invitation .invitation-intro {
+    font-family: 'Noto Serif Tamil', serif;
+    font-size: 14px;
+    line-height: 2;
+}
+
+#ta .relative-name {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+#ta .special-invitation .special-name {
+    font-size: clamp(24px, 5vw, 32px);
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+    .premium-invitation {
+        padding: 25px 12px;
+        margin: 20px auto;
+    }
+
+    .person-block {
+        padding: 20px 0;
+    }
+
+    .premium-invitation .royal-profession {
+        font-size: 12px;
+    }
+
+    .premium-invitation .invitation-intro {
+        font-size: 14px;
+    }
+
+    .premium-invitation .royal-time {
+        font-size: 18px;
+    }
+
+    .relative-name {
+        font-size: 20px;
+    }
+
+    .family-category {
+        font-size: 16px;
+    }
+
+    .relative-details {
+        font-size: 12px;
+    }
+}
+
+
+
+
+    
+/* Final editorial hierarchy */
+body{font-family:Lora,Georgia,serif;font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+html[lang=ta] body{font-family:'Noto Serif Tamil',serif}
+main{max-width:850px;padding:12px 14px} section,.couple-section{max-width:740px;margin:24px auto;padding:clamp(24px,5vw,48px);border:1px solid #b59b60;border-radius:24px;background:rgba(255,253,247,.96);box-shadow:0 8px 30px #29483d12}
+section:before{font-size:24px;margin-bottom:12px} header{min-height:auto;padding:48px 18px 32px} header h1,.intro h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;font-size:clamp(38px,8vw,72px)}
+html[lang=ta] header h1{font-family:'Noto Serif Tamil',serif;font-size:clamp(28px,6vw,48px);line-height:1.5}
+.intro{padding:clamp(16px,4vw,32px);max-height:95vh;overflow:auto} .intro h1{font-size:clamp(34px,7vw,62px)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-size:14px;padding:8px 13px} button:focus-visible,a:focus-visible{outline:3px solid #92763a;outline-offset:3px}
+.premium-invitation{margin:24px auto;padding:clamp(24px,5vw,48px)} .premium-invitation .royal-name{font-size:clamp(38px,8vw,58px)} .tamil-invitation .royal-name{font-size:clamp(27px,6vw,42px)}
+.premium-invitation .royal-label,.portrait-label{color:#80652e;font-size:13px;letter-spacing:2px} .premium-invitation .royal-degree{color:#80652e} .premium-invitation .royal-venue{border:0;padding:0} .person-block{padding:18px 0}
+.family-title{margin:0 0 24px;color:#80652e;line-height:1.4} .family-category{border:0;border-bottom:1px solid #d9cba6;padding:0 0 10px;margin:28px 0 14px;color:#315a47;font-size:19px;line-height:1.5} .relative-block{margin:0 auto;padding:14px 0;border-bottom:1px solid #e9e2d1;max-width:580px} .relative-block:last-child{border-bottom:0} section .relative-name{margin:3px 0;font-size:clamp(20px,4vw,25px);line-height:1.4} section .relative-details{color:#6e6655;font-size:14px;line-height:1.6} .relative-block .gold-ampersand{font-size:17px;margin:3px 0} #ta .relative-name{font-size:clamp(17px,3.8vw,21px);line-height:1.8} .little-stars .relative-name{padding:7px 0;border-bottom:1px solid #eee6d5} .little-stars .relative-name:last-child{border:0} .schedule .family-category{border:0;color:#80652e;margin-bottom:4px;padding:0} .schedule .event-time{font-weight:600;font-size:17px;padding:10px;background:#edf1e7;border-radius:10px;margin-bottom:18px}
+.couple-heading{font-family:Cinzel,serif;font-size:clamp(22px,5vw,30px);color:#80652e} .person h3{font-family:'Cormorant Garamond',serif;font-size:clamp(20px,4vw,29px);border:0;padding:0;line-height:1.3} .person-label{color:#80652e;letter-spacing:1px} .person p:last-child{font-size:13px} #ta .person h3,#ta .couple-heading{font-family:'Noto Serif Tamil',serif} #ta .person h3{font-size:clamp(16px,3.8vw,23px)}
+.portrait-frame{max-width:570px;margin:20px auto;padding:6px;border:2px solid #b59b60;border-radius:24px;background:#fffdf5} .portrait-frame img{display:block;width:100%;height:auto;border-radius:17px} .portrait-name{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,7vw,52px);line-height:1.15;margin:20px 0 8px;color:#244636} .portrait-quote{font-size:15px;font-style:italic;color:#6e6655} html[lang=ta] .portrait-name{font-family:'Noto Serif Tamil',serif;font-size:clamp(24px,5vw,36px);line-height:1.6} html[lang=ta] .portrait-label{letter-spacing:0} .missing-photo{display:none!important}
+.special-invitation{margin:28px auto 0;padding:24px 12px} .special-invitation h2{line-height:1.3} .special-invitation .special-heading{color:#315a47}
+.count{font-size:16px;max-width:740px;width:100%;margin:12px auto 0} .count h2{font-family:Cinzel,serif;font-size:clamp(20px,4vw,28px);margin:14px 0;color:#315a47} html[lang=ta] .count h2{font-family:'Noto Serif Tamil',serif} .time-grid{gap:8px;margin:18px auto} .time-label{color:#6e6655} .married-celebration{background:#fffdf5;border:1px solid #b59b60;border-radius:22px;padding:25px 18px;margin:20px auto;max-width:650px} .married-celebration h3{border:0;padding:0;margin:12px 0} .celebration-heart{font-size:52px;color:#b59b60} .celebration-decoration{color:#b59b60;margin:15px 0} .celebration-names{font-size:clamp(25px,5vw,38px)} .celebration-wish{color:#80652e} .celebration-love{font-style:italic}
+@media(max-width:600px){main{padding:8px 10px} section,.couple-section{padding:24px 14px;margin:18px auto} .couple-container{gap:8px;align-items:flex-start} .couple-heart{align-self:center} .time-label{font-size:10px} .family-category{font-size:17px} .relative-block{padding:12px 0} .dk-advertisement{padding:30px 15px}}
+</style>
+</head>
+
+<body><audio id="weddingMusic" loop="" preload="auto">
+<source src="./Music/Wedding_song.m4a" type="audio/mp4"/>
 </audio>
-  <body>
-    <div class="door" id="door">
-      <div class="panel left"></div>
-      <div class="panel right"></div>
-      <div class="intro">
-        <p>Divine blessings</p>
-        <h1>Kishore Kumar<br>&
-        <br/>Subashree</h1>
-        <p>12 February 2027</p>
-        <button id="enter">Open Royal Invitation</button>
-      </div>
-    </div>
-    <header>
-      <p data-en="❦ THE WEDDING ❦" data-ta="❦ திருமண விழா ❦">
+<div class="door" id="door">
+<div class="panel left"></div>
+<div class="panel right"></div>
+<div class="intro">
+<p>Divine blessings</p>
+<h1>Kishore Kumar<br/>&amp;
+        <br>Subasri</br></h1>
+<p>12 February 2027</p>
+<button id="enter">Open Royal Invitation</button>
+</div>
+</div>
+<header>
+<p data-en="❦ THE WEDDING ❦" data-ta="❦ திருமண விழா ❦">
         ❦   THE ROYAL WEDDING   ❦
       </p>
-      <h1
-        data-en="Kishore Kumar &amp; Subashree"
-        data-ta="கிஷோர் குமார் &amp; சுபஸ்ரீ"
-      >
-        Kishore Kumar<br />&amp;<br />Subashree
+<h1 data-en="Kishore Kumar &amp; Subasri" data-ta="கிஷோர் குமார் &amp; சுபஸ்ரீ">
+        Kishore Kumar<br/>&amp;<br/>Subasri
       </h1>
-      <p
-        data-en="12 February 2027 · Chennai"
-        data-ta="12 பிப்ரவரி 2027 · சென்னை"
-      >
+<p data-en="12 February 2027 · Chennai" data-ta="12 பிப்ரவரி 2027 · சென்னை">
         12 February 2027 · Chennai
       </p>
-      <div class="count" id="count"></div>
-    </header>
-    <nav>
-      <button data-language="en">English</button>
-      <button data-language="ta">தமிழ்</button>
-      <button id="music">Play sample music</button>
-    </nav>
-    <main>
-      <div id="en">
-        <div class="couple-section">
-
-            <h2 class="couple-heading">The Beautiful Couple</h2>
-
-            <div class="couple-container">
-
-                <div class="person">
-                    <img src="./Images/groom.jpeg"
-                        alt="Kishore Kumar"
-                        class="couple-photo">
-
-                    <p class="person-label">THE GROOM</p>
-                    <h3>S. Kishore Kumar</h3>
-                    <p>DME BBA</p>
-                </div>
-
-                <div class="couple-heart">♥</div>
-
-                <div class="person">
-                    <img src="./Images/Bride.jpeg"
-                        alt="Subashree"
-                        class="couple-photo">
-
-                    <p class="person-label">THE BRIDE</p>
-                    <h3>K. Subashree</h3>
-                    <p>M.Sc., M.Ed., NET</p>
-                </div>
-
-            </div>
-
-            <p class="couple-quote">
+<div class="count" id="count"></div>
+</header>
+<nav>
+<button data-language="en">English</button>
+<button data-language="ta">தமிழ்</button>
+<button id="music">Play sample music</button>
+</nav>
+<main><section class="couple-portrait" id="couplePortrait"><p class="royal-label" data-en="Two souls · One beautiful beginning" data-ta="இரு இதயங்கள் · ஓர் இனிய தொடக்கம்">Two souls · One beautiful beginning</p><div class="portrait-frame"><img alt="Kishore Kumar and Subasri" onerror="this.closest('#couplePortrait').classList.add('missing-photo')" src="./Images/couple.jpeg"/></div><h2 class="portrait-name" data-en="Kishore &amp; Subasri" data-ta="கிஷோர் &amp; சுபஸ்ரீ">Kishore &amp; Subasri</h2><p class="portrait-quote" data-en="Together is a beautiful place to be." data-ta="இணைந்த இதயங்கள் என்றும் இனிமை.">Together is a beautiful place to be.</p></section>
+<div id="en">
+<div class="couple-section">
+<h2 class="couple-heading">The Beautiful Couple</h2>
+<div class="couple-container">
+<div class="person">
+<img alt="Kishore Kumar" class="couple-photo" src="./Images/groom.jpeg"/>
+<p class="person-label">THE GROOM</p>
+<h3>S. Kishore Kumar</h3>
+<p>DME., BBA</p>
+</div>
+<div class="couple-heart">♥</div>
+<div class="person">
+<img alt="Subasri" class="couple-photo" src="./Images/Bride.jpeg"/>
+<p class="person-label">THE BRIDE</p>
+<h3>K. Subasri</h3>
+<p>M.Sc., M.Ed., NET</p>
+</div>
+</div>
+<p class="couple-quote">
                 Two Souls. One Beautiful Beginning.
             </p>
+</div>
 
+<section class="premium-invitation">
+<div class="invitation-ornament">
+        ❦ ───────── ❦ ───────── ❦
+    </div>
+<p class="divine-heading">
+        With the Divine Blessings of
+    </p>
+<p class="divine-name">
+        Adaiyapulam Sri Ellayamman &amp; Lord Murugan
+    </p>
+<h2 class="invitation-title">
+        Wedding Invitation
+    </h2>
+<p class="invitation-intro">
+        With immense joy and gratitude,
+        we cordially invite you and your beloved
+        family to grace the auspicious occasion
+        of the wedding of
+    </p>
+
+<div class="person-block">
+<p class="royal-label">THE GROOM</p>
+<h2 class="royal-name">
+            S. Kishore Kumar
+        </h2>
+<p class="royal-degree">DME, BBA</p>
+<p class="royal-profession">
+            Director – Three Mount Impex Private Limited
+        </p>
+<p class="relationship-label">
+            Beloved son of
+        </p>
+<p class="parent-name">
+            Mr. G. Srinivasan Mudaliar
+        </p>
+<span class="gold-ampersand">&amp;</span>
+<p class="parent-name">
+            Mrs. S. Sridevi Srinivasan
+        </p>
+</div>
+
+<div class="weds-block">
+<span class="weds-text">Weds</span>
+<div class="invitation-ornament">
+            ────── ♡ ──────
         </div>
+</div>
 
-        <section>
-          <p>
-            Adaiyapulam | With the Divine Blessings of Sri Ellayamman &amp; Lord
-            Murugan
-          </p>
-          <h2>Wedding Invitation</h2>
-          <p>
-            With immense joy and gratitude, we cordially invite you and your
-            beloved family
-          </p>
-          <p>to grace the auspicious occasion of the wedding of</p>
-          <p>S. Kishore Kumar, DME, BBA</p>
-          <p>The Director – Three Mount Impex Private Limited</p>
-          <p>Son of</p>
-          <p>Mr. G. Srinivasan Mudaliar</p>
-          <p>&amp; Mrs. S. Sridevi Srinivasan</p>
-          <p>Weds</p>
-          <p>K. Subashree, M.Sc., M.Ed., NET</p>
-          <p>Assistant Professor</p>
-          <p>Daughter of</p>
-          <p>Mr. M. Kannadasan Mudaliar</p>
-          <p>&amp; Mrs. K. Malathi Kannadasan</p>
-          <p>Friday, 12th February 2027</p>
-          <p>Auspicious Muhurtham · 6:00 AM to 7:30 AM</p>
-          <p>Kumbha Lagnam</p>
-          <p>Sri Serndhaiyan Mahal · Chennai – 600099</p>
-          <p>
-            We wholeheartedly invite you, along with your family and friends, to
-            join us on
-          </p>
-          <p>
-            this auspicious occasion and shower your blessings upon the
-            newlyweds as they
-          </p>
-          <p>embark on a beautiful journey of togetherness.</p>
-          <p>
-            Your gracious presence and blessings will make our celebration even
-            more
-          </p>
-          <p>memorable.</p>
-        </section>
-        <section>
-          <h2>Our Family Heritage</h2>
-          <p>Groom’s ancestors</p>
-          <p>Late G. Govindaraj Mudaliar &amp; Late G. Parvathi Ammal *</p>
-          <p>
-            Mrs. T. Bhuvaneswari Ammal  &amp;  Late T. Thayumanavanan Mudaliar *
-          </p>
-          <p>Bride’s ancestors</p>
-          <p>Muthukumara Swamy &amp; Late Saroja *</p>
-          <p>Late Rajagopal &amp; Late Ranjitham *</p>
-          <p>With love &amp; warm regards</p>
-          <p>Mr. G. Srinivasan Mudaliar &amp; Mrs. S. Sridevi Srinivasan</p>
-          <p>Mr. M. Kannadasan Mudaliar (Export Fabrics)</p>
-          <p>&amp; Mrs. K. Malathi Kannadasan</p>
-          <p>K. Aravind, B.E., MBA, Chennai</p>
-          <p>The Srinivasan &amp; Kannadasan Families</p>
-          <p>Eagerly awaiting your gracious presence</p>
-          <p>S. Dinesh Kumar DCE, B.Com</p>
-          <!-- <p>DCE, B.Com</p> -->
-          <p>Relatives, Friends &amp; Well-wishers</p>
-          <!-- <p>* Ancestral readings remain provisional.</p> -->
-        </section>
-        <section>
-          <h2>Our Beloved Relatives</h2>
-          <h3>Maternal uncle</h3>
-          <p>Mr. T. Anandan Mudaliar (S. Rly.) &amp; Mrs. A. Mala *</p>
-          <p>V. Manjula &amp; Late T. Venkatesan Mudaliar *</p>
-          <h3>Aunts</h3>
-          <p>S. Chitra &amp; Late Subramani *</p>
-          <p>P. Padmavathi Palani (Late)</p>
-          <h3>Elder Sisters &amp; Brothers-in-Law</h3>
+<div class="person-block">
+<p class="royal-label">THE BRIDE</p>
+<h2 class="royal-name">
+            K. Subasri
+        </h2>
+<p class="royal-degree">
+            M.Sc., M.Ed., NET
+        </p>
+<p class="royal-profession">
+            Assistant Professor
+        </p>
+<p class="relationship-label">
+            Beloved daughter of
+        </p>
+<p class="parent-name">
+            Mr. M. Kannadhasan Mudaliar
+        </p>
+<span class="gold-ampersand">&amp;</span>
+<p class="parent-name">
+            Mrs. K. Malathi Kannadhasan
+        </p>
+</div>
+<div class="invitation-ornament">
+        ❦ ───────── ❦
+    </div>
 
-<p>
-    Mr. S. Ramesh Mudaliar (Saresh Nidhi Agro Foods)
-    &amp; Mrs. R. Sasikala
-</p>
-
-<p>
-    Mr. C. Senthil Kumar Mudaliar, MA, BL
-    (Advocate in High Court)
-    &amp; Mrs. S. Vidhya
-</p>
-
-<p>
-    Mr. Dhanasekar Mudaliar, CA
-    (Target Corp India Pvt Ltd)
-    &amp; Mrs. D. Kanchana, MCA
-</p>
-
-<h3>In-Laws</h3>
-
-<p>
-    Mr. V. Karthikeyan, BE (Movate Technology)
-    &amp; Mrs. K. Sangavai, BE, ME
-</p>
-          <p>
-            Mrs. M. Divya, BCA &amp; Mr. V. Muthukumaravel, BE (Lotus Foot Wear)
-            *
-          </p>
-          <p>A. Ragav, CA</p>
-          <p>A. Sanjeev, <span class="over">CA</span></p>
-        </section>
-        <section>
-          <h2>Our Little Stars</h2>
-          <p>R. Suresh Nidhi *</p>
-          <p>R. Kiran Nidhi *</p>
-          <p>S. Hiniya Sri *</p>
-          <p>S. Vinukarthik *</p>
-          <p>D. Rakshan Sai *</p>
-          <p>D. Mayuran Sai *</p>
-          <p>K. Anvika *</p>
-          <p>K. Yugansai *</p>
-          <p>M. Dharun *</p>
-          <p>M. Kavi Yazhini *</p>
-        </section>
-        <section>
-          <h2>Wedding Celebrations</h2>
-          <h3>Pandakkal</h3>
-          <p>10 February 2027 · From 5 AM</p>
-          <h3>Reception</h3>
-          <p>11 February 2027 · From 6 PM · DJ Music</p>
-          <h3>Muhurtham</h3>
-          <p>12 February 2027 · 6–7:30 AM · Kumbha Lagnam</p>
-        </section>
-      </div>
-      <div hidden="" id="ta">
-        <div class="couple-section">
-
-            <h2 class="couple-heading">மணமக்கள்</h2>
-
-            <div class="couple-container">
-
-                <div class="person">
-                    <img src="./Images/groom.jpeg"
-                        alt="கிஷோர் குமார்"
-                        class="couple-photo">
-
-                    <p class="person-label">மணமகன்</p>
-                    <h3>S. கிஷோர் குமார்</h3>
-                    <p>DME,BBA</p>
-                </div>
-
-                <div class="couple-heart">♥</div>
-
-                <div class="person">
-                    <img src="./Images/Bride.jpeg"
-                        alt="சுபஸ்ரீ"
-                        class="couple-photo">
-
-                    <p class="person-label">மணமகள்</p>
-                    <h3>K. சுபஸ்ரீ</h3>
-                    <p>M.Sc., M.Ed., NET</p>
-                </div>
-
-            </div>
-
-            <p class="couple-quote">
+<div class="royal-date-block">
+<p class="royal-label">SAVE THE DATE</p>
+<h2 class="royal-date">
+            12 February 2027
+        </h2>
+<p class="royal-day">Friday</p>
+<p class="relationship-label">
+            Auspicious Muhurtham
+        </p>
+<p class="royal-time">
+            6:00 AM to 7:30 AM
+        </p>
+<p class="royal-profession">
+            Kumbha Lagnam
+        </p>
+<div class="invitation-ornament">❦</div>
+<p class="royal-label">WEDDING VENUE</p>
+<h3 class="royal-venue">
+            Sri Serndhaiyan Mahal
+        </h3>
+<p>Chennai – 600099</p>
+</div>
+<p class="invitation-intro">
+        We wholeheartedly invite you, along with
+        your family and friends, to join us on this
+        auspicious occasion and shower your blessings
+        upon the newlyweds as they embark on a
+        beautiful journey of togetherness.
+    </p>
+<p class="invitation-intro">
+        Your gracious presence and blessings will
+        make our celebration even more memorable.
+    </p>
+</section>
+<section class="heritage">
+<h2 class="family-title">Our Family Heritage</h2>
+<h3 class="family-category">Groom’s ancestors</h3>
+<div class="relative-block"><p class="relative-name">Late G. Govindaraj Mudaliar</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late G. Parvathi Ammal</p></div>
+<div class="relative-block"><p class="relative-name">T. Bhuvaneswari Ammal</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late T. Thayumanavanan Mudaliar</p></div>
+<h3 class="family-category">Bride’s ancestors</h3>
+<div class="relative-block"><p class="relative-name">Muthukumara Swamy</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late Saroja</p></div>
+<div class="relative-block"><p class="relative-name">Late Rajagopal</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late Ranjitham</p></div>
+<h3 class="family-category">With love &amp; warm regards</h3>
+<div class="relative-block"><p class="relative-name">Mr. G. Srinivasan Mudaliar</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. S. Sridevi Srinivasan</p></div>
+<div class="relative-block"><p class="relative-name">Mr. M. Kannadhasan Mudaliar</p><span class="relative-details">(Export Fabrics)</span></div>
+<div class="relative-block"><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. K. Malathi Kannadhasan</p></div>
+<div class="relative-block"><p class="relative-name">K. Aravind</p><span class="relative-details">B.E., MBA, Chennai</span></div>
+<div class="special-invitation">
+<div class="special-decoration">❦ ───── ❦ ───── ❦</div>
+<p class="special-heading">
+                    Eagerly awaiting your gracious presence
+                </p>
+<h2 class="special-name">S. Dinesh Kumar</h2>
+<p class="special-qualification">DCE, B.Com</p>
+<div class="special-decoration">❦</div>
+</div>
+</section>
+<section class="relatives">
+<h2 class="family-title">Our Beloved Relatives</h2>
+<h3 class="family-category">Maternal uncle</h3>
+<div class="relative-block"><p class="relative-name">Mr. T. Anandan Mudaliar</p><span class="relative-details">(S. Rly.)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. A. Mala</p></div>
+<div class="relative-block"><p class="relative-name">V. Manjula</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late T. Venkatesan Mudaliar</p></div>
+<h3 class="family-category">Aunts</h3>
+<div class="relative-block"><p class="relative-name">S. Chitra</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late Subramani</p></div>
+<div class="relative-block"><p class="relative-name">P. Padmavathi Palani</p><span class="relative-details">(Late)</span></div>
+<h3 class="family-category">Elder Sisters &amp; Brothers-in-Law</h3>
+<div class="relative-block"><p class="relative-name">Mr. S. Ramesh Mudaliar</p><span class="relative-details">(Saresh Nidhi Agro Foods)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. R. Sasikala</p></div>
+<div class="relative-block"><p class="relative-name">Mr. C. Senthil Kumar Mudaliar</p><span class="relative-details">MA, BL</span><span class="relative-details">(Advocate in High Court)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. S. Vidhya</p></div>
+<div class="relative-block"><p class="relative-name">Mr. Dhanasekar Mudaliar</p><span class="relative-details">CA</span><span class="relative-details">(Target Corp India Pvt Ltd)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. D. Kanchana</p><span class="relative-details">MCA</span></div>
+<h3 class="family-category">In-Laws</h3>
+<div class="relative-block"><p class="relative-name">Mr. V. Karthikeyan</p><span class="relative-details">BE</span><span class="relative-details">(Movate Technology)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. K. Sangavai</p><span class="relative-details">BE, ME</span></div>
+<div class="relative-block"><p class="relative-name">Mr. V. Muthukumaravel</p><span class="relative-details">BE</span><span class="relative-details">(Lotus Foot Wear)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. M. Divya</p><span class="relative-details">BCA</span></div>
+<div class="relative-block"><p class="relative-name">A. Ragav</p><span class="relative-details">CA</span></div>
+<p class="relative-name">A. Sanjeev, <span class="over">CA</span></p>
+</section>
+<section class="little-stars">
+<h2 class="family-title">Our Little Stars</h2>
+<p class="relative-name">R. Saresh Nidhi</p>
+<p class="relative-name">R. Kishaan Nidhi</p>
+<p class="relative-name">S. Hiniya Sri</p>
+<p class="relative-name">S. Vinu karthik</p>
+<p class="relative-name">D. Rakshan Sai</p>
+<p class="relative-name">D. Mayuran Sai</p>
+<p class="relative-name">K. Hanvika</p>
+<p class="relative-name">K. Lugan Sai</p>
+<p class="relative-name">M. Tharush</p>
+<p class="relative-name">M. Kavi Yazhini</p>
+</section>
+<section class="schedule">
+<h2 class="family-title">Wedding Celebrations</h2>
+<h3 class="family-category">Pandakkal</h3>
+<p class="event-time">10 February 2027 · From 5 AM</p>
+<h3 class="family-category">Reception</h3>
+<p class="event-time">11 February 2027 · From 6 PM · DJ Music</p>
+<h3 class="family-category">Muhurtham</h3>
+<p class="event-time">12 February 2027 · 6–7:30 AM · Kumbha Lagnam</p>
+</section>
+</div>
+<div hidden="" id="ta">
+<div class="couple-section">
+<h2 class="couple-heading">மணமக்கள்</h2>
+<div class="couple-container">
+<div class="person">
+<img alt="கிஷோர் குமார்" class="couple-photo" src="./Images/groom.jpeg"/>
+<p class="person-label">மணமகன்</p>
+<h3>S. கிஷோர் குமார்</h3>
+<p>DME,BBA</p>
+</div>
+<div class="couple-heart">♥</div>
+<div class="person">
+<img alt="சுபஸ்ரீ" class="couple-photo" src="./Images/Bride.jpeg"/>
+<p class="person-label">மணமகள்</p>
+<h3>K. சுபஸ்ரீ</h3>
+<p>M.Sc., M.Ed., NET</p>
+</div>
+</div>
+<p class="couple-quote">
                 இரு இதயங்கள் இணையும் இனிய தருணம்
             </p>
+</div>
+<section class="premium-invitation tamil-invitation">
 
-        </div>
-        <section>
-          <p>அடையாபுலம் ஸ்ரீ எல்லையம்மன் துணை</p>
-          <h2>திருமண அழைப்பிதழ்</h2>
-          <p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p class="divine-name">அடையாபுலம் ஸ்ரீ எல்லையம்மன் துணை</p><h2 class="invitation-title">திருமண அழைப்பிதழ்</h2><p class="invitation-intro">
             அருள்மிகு ஸ்ரீ முருகப்பெருமான் திருவருள் துணைக்கொண்டு தங்களையும்
             தங்கள் குடும்பத்தினரையும் அன்புடன் அழைக்கின்றோம்.
-          </p>
-          <h3>S. கிஷோர் குமார், DME, BBA</h3>
-          <p>The Director – Three Mount Impex Private Limited</p>
-          <p>
-            திரு. G. சீனிவாசன் முதலியார் &amp; திருமதி S. ஸ்ரீதேவி சீனிவாசன்
-            ஆகியோரின் மூத்த மகன்
-          </p>
-          <p>மணமகன்</p>
-          <h3>K. சுபஸ்ரீ, M.Sc., M.Ed., NET</h3>
-          <p>Assistant Professor</p>
-          <p>
-            திரு. M. கண்ணதாசன் முதலியார் &amp; திருமதி K. மாலதி கண்ணதாசன்
-            ஆகியோரின் மகள்
-          </p>
-          <p>12.02.2027 வெள்ளிக்கிழமை</p>
-          <p>காலை 6.00 முதல் 7.30 மணிக்குள் · கும்ப லக்கினம்</p>
-          <p>ஸ்ரீ சேர்ந்தையன் மஹால், சென்னை – 600099</p>
-          <p>
+          </p><div class="person-block"><p class="royal-label">திருவளர்ச்செல்வன்</p><h2 class="royal-name">S. கிஷோர் குமார்</h2><p class="royal-degree">DME, BBA</p><p class="royal-profession">The Director – Three Mount Impex Private Limited</p><p class="parent-name">திரு. G. சீனிவாசன் முதலியார்</p><span class="gold-ampersand">&amp;</span><p class="parent-name">திருமதி S. ஸ்ரீதேவி சீனிவாசன்
+           </p><p class="relationship-label">ஆகியோரின் மூத்த மகன்</p></div><div class="weds-text">♡</div><div class="person-block"><p class="royal-label">திருவளர்ச்செல்வி</p><h2 class="royal-name">K. சுபஸ்ரீ</h2><p class="royal-degree">M.Sc., M.Ed., NET</p><p class="royal-profession">Assistant Professor</p><p class="parent-name">திரு. M. கண்ணதாசன் முதலியார்</p><span class="gold-ampersand">&amp;</span><p class="parent-name">திருமதி K. மாலதி கண்ணதாசன்
+           </p><p class="relationship-label">ஆகியோரின் மகள்</p></div><div class="royal-date-block"><p class="royal-date">12.02.2027 வெள்ளிக்கிழமை</p><p class="royal-time">காலை 6.00 முதல் 7.30 மணிக்குள் · கும்ப லக்கினம்</p><p class="royal-venue">ஸ்ரீ சேர்ந்தையன் மஹால், சென்னை – 600099</p></div><p class="invitation-intro">
             தாங்கள் சுற்றமும் நட்பும் சூழ வருகை தந்து மணமக்களை வாழ்த்தியருளுமாறு
             அன்புடன் அழைக்கின்றோம்.
-          </p>
-        </section>
-        <section>
-          <h2>குடும்பப் பாரம்பரியம்</h2>
-          <h3>மணமகன் முன்னோர்</h3>
-          <p>லேட் G. கோவிந்தராஜ் முதலியார் &amp; லேட் G. பார்வதி அம்மாள் *</p>
-          <p>
-            திருமதி T. புவனேஸ்வரி அம்மாள் &amp; லேட் T. தாயுமானவன் முதலியார் *
-          </p>
-          <h3>மணமகள் முன்னோர்</h3>
-          <p>முத்துக்குமார சுவாமி &amp; லேட் சரோஜா *</p>
-          <p>லேட் ராஜகோபால் &amp; லேட் ரஞ்சிதம் *</p>
-          <h3>அன்புடன் அழைக்கும்</h3>
-          <p>
-            திரு. G. சீனிவாசன் முதலியார் &amp; திருமதி S. ஸ்ரீதேவி சீனிவாசன்
-          </p>
-          <p>திரு. M. கண்ணதாசன் முதலியார் (Export Fabrics)</p>
-          <p>&amp; திருமதி K. மாலதி கண்ணதாசன்</p>
-          <p>K. அரவிந்த், B.E., MBA, சென்னை</p>
-          <p>சீனிவாசன் மற்றும் கண்ணதாசன் குடும்பத்தினர்</p>
-          <h3>தங்களை அன்புடன் எதிர்நோக்கும்</h3>
-          <p>S. தினேஷ் குமார், DCE, B.Com</p>
-          <p>உற்றார், உறவினர் மற்றும் நண்பர்கள்</p>
-          <small>* பெயர்கள் சரிபார்க்கப்பட வேண்டும்.</small>
-        </section>
-        <section>
-          <h2>உற்றார் உறவினர்கள்</h2>
-          <h3>தாய்மாமன்</h3>
-          <p>திரு. T. ஆனந்தன் முதலியார் (S. Rly.) &amp; திருமதி A. மாலா *</p>
-          <p>V. மஞ்சுளா &amp; லேட் T. வெங்கடேசன் முதலியார் *</p>
-          <h3>அத்தை</h3>
-          <p>S. சித்ரா &amp; லேட் சுப்பிரமணி *</p>
-          <p>P. பத்மாவதி பழனி (Late)</p>
-          <!-- <h3>அக்கா, மாமா</h3> -->
-          <!-- <p>திரு. S. ரமேஷ் முதலியார் &amp; திருமதி R. சசிகலா *</p>
-          <p>
-            திரு. C. செந்தில் குமார் முதலியார், MA, BL (உயர் நீதிமன்ற
-            வழக்கறிஞர்) &amp; திருமதி S. வித்யா *
-          </p>
-          <p>திரு. தனசேகர் முதலியார், CA &amp; திருமதி D. காஞ்சனா, MCA *</p>
-          <h3>மைத்துனர்</h3>
-          <p>
-            திரு. V. கார்த்திகேயன், BE (Movate Technology) &amp; திருமதி K.
-            சங்கீதா, ME *
-          </p>
-          <p>
-            திருமதி M. திவ்யா, BCA &amp; திரு. V. முத்துக்குமாரவேல், BE (Lotus
-            Foot Wear) *
-          </p> -->
-
-          <h3>அக்கா மற்றும் அத்தான்கள்</h3>
-
-<p>
-    திரு. S. ரமேஷ் முதலியார் (Saresh Nidhi Agro Foods)
-    &amp; திருமதி R. சசிகலா
-</p>
-
-<p>
-    திரு. C. செந்தில் குமார் முதலியார், MA, BL
-    (உயர்நீதிமன்ற வழக்கறிஞர்)
-    &amp; திருமதி S. வித்யா
-</p>
-
-<p>
-    திரு. தனசேகர் முதலியார், CA
-    (Target Corporation India Private Limited)
-    &amp; திருமதி D. காஞ்சனா, MCA
-</p>
-
-<h3>மைத்துனர் மற்றும் மைத்துனிகள்</h3>
-
-<p>
-    திரு. V. கார்த்திகேயன், BE
-    (Movate Technology)
-    &amp; திருமதி K. சங்கவை, BE, ME
-</p>
-
-
-
-
-          <p>A. ராகவ், CA</p>
-          <p>A. சஞ்சீவ், <span class="over">CA</span></p>
-        </section>
-        <section>
-          <h2>குட்டீஸ்</h2>
-          <p>R. சுரேஷ் நிதி *</p>
-          <p>R. கிரண் நிதி *</p>
-          <p>S. ஹினியா ஸ்ரீ *</p>
-          <p>S. வினுகார்த்திக் *</p>
-          <p>D. ரக்ஷன் சாய் *</p>
-          <p>D. மயூரன் சாய் *</p>
-          <p>K. அன்விகா *</p>
-          <p>K. யுகன்சாய் *</p>
-          <p>M. தருண் *</p>
-          <p>M. கவி யாழினி *</p>
-          <small>பெயர்கள் சரிபார்க்கப்பட வேண்டும்.</small>
-        </section>
-        <section>
-          <h2>நிகழ்ச்சி நிரல்</h2>
-          <h3>பந்தக்கால்</h3>
-          <p>10.02.2027 · காலை 5 மணி முதல்</p>
-          <h3>மணமக்கள் அழைப்பு</h3>
-          <p>11.02.2027 · மாலை 6 மணி முதல் · DJ இசை</p>
-          <h3>சுபமுகூர்த்தம்</h3>
-          <p>12.02.2027 · காலை 6.00 – 7.30 · கும்ப லக்கினம்</p>
-        </section>
-      </div>
-
-
-
-
-<!-- Full Screen Photo Viewer -->
-
-<div id="photoViewer" class="photo-viewer" hidden>
-
-    <button
-        id="closePhotoViewer"
-        class="close-viewer"
-        aria-label="Close photograph"
-    >
-        &times;
-    </button>
-
-    <img id="fullPhoto" alt="Wedding memory">
-
+          </p></section>
+<section class="heritage">
+<h2 class="family-title">குடும்பப் பாரம்பரியம்</h2>
+<h3 class="family-category">மணமகன் முன்னோர்</h3>
+<div class="relative-block"><p class="relative-name">லேட் G. கோவிந்தராஜ் முதலியார்</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் G. பார்வதி அம்மாள்</p></div>
+<div class="relative-block"><p class="relative-name">T. புவனேஸ்வரி அம்மாள்</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் T. தாயுமானவன் முதலியார்</p></div>
+<h3 class="family-category">மணமகள் முன்னோர்</h3>
+<div class="relative-block"><p class="relative-name">முத்துக்குமார சுவாமி</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் சரோஜா</p></div>
+<div class="relative-block"><p class="relative-name">லேட் ராஜகோபால்</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் ரஞ்சிதம்</p></div>
+<h3 class="family-category">அன்புடன் அழைக்கும்</h3>
+<div class="relative-block"><p class="relative-name">திரு. G. சீனிவாசன் முதலியார்</p><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி S. ஸ்ரீதேவி சீனிவாசன்</p></div>
+<div class="relative-block"><p class="relative-name">திரு. M. கண்ணதாசன் முதலியார்</p><span class="relative-details">(Export Fabrics)</span></div>
+<div class="relative-block"><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி K. மாலதி கண்ணதாசன்</p></div>
+<div class="relative-block"><p class="relative-name">K. அரவிந்த்</p><span class="relative-details">B.E., MBA, சென்னை</span></div>
+<div class="special-invitation">
+<div class="special-decoration">❦ ───── ❦ ───── ❦</div>
+<p class="special-heading">
+                    தங்களை அன்புடன் எதிர்நோக்கும்
+                </p>
+<h2 class="special-name">S. தினேஷ் குமார்</h2>
+<p class="special-qualification">DCE, B.Com</p>
+<div class="special-decoration">❦</div>
+</div>
+</section>
+<section class="relatives">
+<h2 class="family-title">உற்றார் உறவினர்கள்</h2>
+<h3 class="family-category">தாய்மாமன்</h3>
+<div class="relative-block"><p class="relative-name">திரு. T. ஆனந்தன் முதலியார்</p><span class="relative-details">(S. Rly.)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி A. மாலா</p></div>
+<div class="relative-block"><p class="relative-name">V. மஞ்சுளா</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் T. வெங்கடேசன் முதலியார்</p></div>
+<h3 class="family-category">அத்தை</h3>
+<div class="relative-block"><p class="relative-name">S. சித்ரா</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் சுப்பிரமணி</p></div>
+<div class="relative-block"><p class="relative-name">P. பத்மாவதி பழனி</p><span class="relative-details">(Late)</span></div>
+<h3 class="family-category">அக்கா மற்றும் அத்தான்கள்</h3>
+<div class="relative-block"><p class="relative-name">திரு. S. ரமேஷ் முதலியார்</p><span class="relative-details">(Saresh Nidhi Agro Foods)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி R. சசிகலா</p></div>
+<div class="relative-block"><p class="relative-name">திரு. C. செந்தில் குமார் முதலியார்</p><span class="relative-details">MA, BL</span><span class="relative-details">(உயர்நீதிமன்ற வழக்கறிஞர்)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி S. வித்யா</p></div>
+<div class="relative-block"><p class="relative-name">திரு. தனசேகர் முதலியார்</p><span class="relative-details">CA</span><span class="relative-details">(Target Corp India Pvt Ltd)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி D. காஞ்சனா</p><span class="relative-details">MCA</span></div>
+<h3 class="family-category">மைத்துனர் மற்றும் மைத்துனிகள்</h3>
+<div class="relative-block"><p class="relative-name">திரு. V. கார்த்திகேயன்</p><span class="relative-details">BE</span><span class="relative-details">(Movate Technology)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி K. சங்கவை</p><span class="relative-details">BE, ME</span></div>
+<div class="relative-block"><p class="relative-name">திரு. V. முத்துக்குமாரவேல்</p><span class="relative-details">BE</span><span class="relative-details">(Lotus Foot Wear)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி M. திவ்யா</p><span class="relative-details">BCA</span></div><div class="relative-block"><p class="relative-name">A. ராகவ்</p><span class="relative-details">CA</span></div>
+<p class="relative-name">A. சஞ்சீவ், <span class="over">CA</span></p>
+</section>
+<section class="little-stars">
+<h2 class="family-title">குட்டீஸ்</h2>
+<p class="relative-name">R. சரேஷ் நிதி</p>
+<p class="relative-name">R. கிஷான் நிதி</p>
+<p class="relative-name">S. ஹினியா ஸ்ரீ</p>
+<p class="relative-name">S. வினு கார்த்திக்</p>
+<p class="relative-name">D. ரக்ஷன் சாய்</p>
+<p class="relative-name">D. மயூரன் சாய்</p>
+<p class="relative-name">K. ஹன்விகா</p>
+<p class="relative-name">K. லுகன் சாய்</p>
+<p class="relative-name">M. தருஷ்</p>
+<p class="relative-name">M. கவி யாழினி</p>
+</section>
+<section class="schedule">
+<h2 class="family-title">நிகழ்ச்சி நிரல்</h2>
+<h3 class="family-category">பந்தக்கால்</h3>
+<p class="event-time">10.02.2027 · காலை 5 மணி முதல்</p>
+<h3 class="family-category">மணமக்கள் அழைப்பு</h3>
+<p class="event-time">11.02.2027 · மாலை 6 மணி முதல் · DJ இசை</p>
+<h3 class="family-category">சுபமுகூர்த்தம்</h3>
+<p class="event-time">12.02.2027 · காலை 6.00 – 7.30 · கும்ப லக்கினம்</p>
+</section>
 </div>
 
 
-
-
-      <section>
-        <h2 data-en="Sri Serndhaiyan Mahal" data-ta="ஸ்ரீ சேர்ந்தையன் மஹால்">
+<section>
+<h2 data-en="Sri Serndhaiyan Mahal" data-ta="ஸ்ரீ சேர்ந்தையன் மஹால்">
           Sri Serndhaiyan Mahal
         </h2>
-        <p data-en="Chennai – 600099" data-ta="சென்னை – 600099">
+<p data-en="Chennai – 600099" data-ta="சென்னை – 600099">
           Chennai – 600099
         </p>
-        <a
-          class="action"
-          data-en="Google Maps directions"
-          data-ta="வழிகாட்டி – Google Maps"
-          href="https://maps.app.goo.gl/aDaFheBnndMgfRXP8"
-          >Google Maps directions</a
-        >
-      </section>
-
-      <button
-        data-en="Share on WhatsApp"
-        data-ta="WhatsApp மூலம் பகிரவும்"
-        id="share"
-      >
+<a class="action" data-en="Google Maps directions" data-ta="வழிகாட்டி – Google Maps" href="https://maps.app.goo.gl/aDaFheBnndMgfRXP8">Google Maps directions</a>
+</section>
+<button data-en="Share on WhatsApp" data-ta="WhatsApp மூலம் பகிரவும்" id="share">
         Share on WhatsApp
       </button>
-    </main>
-    <footer>
-      Forever Invitation · One invitation. A lifetime of memories.
-    </footer>
-      <!-- DK E-Invites Advertisement -->
+</main>
+
 
 <footer class="dk-advertisement">
-
-    <div class="dk-divider">
+<div class="dk-divider">
         ❦ ───────── ❦ ───────── ❦
     </div>
-
-    <p class="dk-credit">
-        DESIGNED & DEVELOPED BY
+<p class="dk-credit">
+        DESIGNED &amp; DEVELOPED BY
     </p>
-
-    <a href="https://www.instagram.com/dk.einvites/"
-       target="_blank"
-       rel="noopener noreferrer"
-       class="dk-logo-link"
-       aria-label="DK E-Invites Instagram">
-
-        <div class="dk-logo">
-            <span>DK</span>
-            <small>E-INVITES</small>
-        </div>
-
-    </a>
-
-    <h2>DK E-Invites</h2>
-
-    <p class="dk-tagline">
+<a aria-label="DK E-Invites Instagram" class="dk-logo-link" href="https://www.instagram.com/dk.einvites/" rel="noopener noreferrer" target="_blank">
+<div class="dk-logo">
+<span>DK</span>
+<small>E-INVITES</small>
+</div>
+</a>
+<h2>DK E-Invites</h2>
+<p class="dk-tagline">
         One Link. A Lifetime of Memories.
     </p>
-
-    <p class="dk-description">
+<p class="dk-description">
         Make your special occasions unforgettable
         with personalized digital invitations.
     </p>
-
-    <a href="https://www.instagram.com/dk.einvites/"
-       target="_blank"
-       rel="noopener noreferrer"
-       class="dk-instagram">
-
-        <svg width="22" height="22"
-             viewBox="0 0 24 24"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2">
-
-            <rect x="2" y="2"
-                  width="20" height="20"
-                  rx="5"/>
-
-            <circle cx="12" cy="12" r="4"/>
-
-            <circle cx="18" cy="6" r="1"
-                    fill="currentColor"/>
-
-        </svg>
+<a class="dk-instagram" href="https://www.instagram.com/dk.einvites/" rel="noopener noreferrer" target="_blank">
+<svg fill="none" height="22" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="22">
+<rect height="20" rx="5" width="20" x="2" y="2"></rect>
+<circle cx="12" cy="12" r="4"></circle>
+<circle cx="18" cy="6" fill="currentColor" r="1"></circle>
+</svg>
 
         Follow us on Instagram
 
     </a>
-
-    <p class="dk-username">@dk.einvites</p>
-
-    <p class="dk-copyright">
+<p class="dk-username">@dk.einvites</p>
+<p class="dk-copyright">
         © 2027 DK E-Invites. All Rights Reserved.
     </p>
-
 </footer>
-
-    <script>
+<script>
 
         // Always open invitation from the top
 
@@ -1542,6 +1643,7 @@ function timeBox(value, label) {
     `;
 }
       
+let lastRender = "";
 function tick() {
 
     const weddingStart = new Date(
@@ -1554,6 +1656,9 @@ function tick() {
 
     const now = new Date();
     const isTamil = currentLanguage === "ta";
+    const renderKey = currentLanguage + (now < weddingStart ? Math.ceil((weddingStart-now)/1000) : now < weddingEnd ? "during" : "after");
+    if (renderKey === lastRender) return;
+    lastRender = renderKey;
 
     // BEFORE WEDDING
 
@@ -1646,7 +1751,7 @@ function tick() {
                 <h3 class="celebration-names">
                     ${isTamil
                         ? "கிஷோர் குமார் & சுபஸ்ரீ"
-                        : "Kishore & Subashree"}
+                        : "Kishore & Subasri"}
                 </h3>
 
                 <h3 class="celebration-wish">
@@ -1686,7 +1791,7 @@ function tick() {
                 <h3>
                     ${isTamil
                         ? "சீனிவாசன் மற்றும் கண்ணதாசன் குடும்பத்தினர்"
-                        : "The Srinivasan & Kannadasan Families"}
+                        : "The Srinivasan & Kannadhasan Families"}
                 </h3>
 
                 <div class="celebration-decoration">
@@ -1709,7 +1814,7 @@ function tick() {
         memories.hidden = afterWedding;
     }
 
-    document.querySelectorAll(".couple-section")
+    document.querySelectorAll(".couple-section, #couplePortrait")
         .forEach(section => {
             section.hidden = afterWedding;
         });
@@ -1725,14 +1830,12 @@ function tick() {
 
         share.onclick = () => {
 
-            let url = location.protocol.startsWith("http")
-                ? "\n" + location.href
-                : "";
+            let url = "\nhttps://dk-einvites.github.io/kishore-subashree/";
 
             let message =
                 currentLanguage === "ta"
                     ? "கிஷோர் குமார் & சுபஸ்ரீ திருமண அழைப்பிதழ்\n12 பிப்ரவரி 2027\nஸ்ரீ சேர்ந்தையன் மஹால், சென்னை"
-                    : "Wedding Invitation\nKishore Kumar & Subashree\n12 February 2027\nSri Serndhaiyan Mahal, Chennai";
+                    : "Wedding Invitation\nKishore Kumar & Subasri\n12 February 2027\nSri Serndhaiyan Mahal, Chennai";
 
             window.open(
                 "https://wa.me/?text=" +
@@ -1749,365 +1852,6 @@ function tick() {
         setLanguage("en");
         updateMusic();
 
-
-
-
-
-
-
-
-
-
-
-
-
-// =====================================
-// DK E-INVITES LIFETIME MEMORIES
-// =====================================
-
-const memoriesWeddingStart = new Date(
-    "2026-12-13T10:46:00+05:30"
-);
-
-const memoriesWeddingEnd = new Date(
-    "2026-12-13T10:46:00+05:30"
-);
-
-const weddingPhotos = [
-    "./Images/wedding_1.jpeg",
-    "./Images/wedding_2.jpeg",
-    "./Images/wedding_3.jpeg",
-    "./Images/wedding_4.jpeg",
-    "./Images/wedding_5.jpeg",
-    "./Images/wedding_6.jpeg"
-];
-
-let galleryLoaded = false;
-let coverMode = "";
-
-
-// LOAD WEDDING PHOTOGRAPHS
-
-function loadWeddingGallery() {
-
-    if (galleryLoaded) return;
-
-    galleryLoaded = true;
-
-    const gallery =
-        document.getElementById("weddingGallery");
-
-    const pending =
-        document.getElementById("galleryPending");
-
-    weddingPhotos.forEach((path, index) => {
-
-        const button = document.createElement("button");
-
-        button.type = "button";
-        button.hidden = true;
-
-        button.setAttribute(
-            "aria-label",
-            `View wedding photograph ${index + 1}`
-        );
-
-        const img = document.createElement("img");
-
-        img.alt = `Wedding memory ${index + 1}`;
-        img.loading = "lazy";
-
-        img.onload = () => {
-            button.hidden = false;
-            pending.hidden = true;
-        };
-
-        img.onerror = () => {
-            button.remove();
-        };
-
-        button.onclick = () => {
-            openWeddingPhoto(path);
-        };
-
-        button.appendChild(img);
-        gallery.appendChild(button);
-
-        img.src = path;
-
-    });
-}
-
-
-// FULL SCREEN PHOTO VIEWER
-
-function openWeddingPhoto(path) {
-
-    document.getElementById("fullPhoto").src = path;
-
-    document.getElementById("photoViewer").hidden = false;
-}
-
-function closeWeddingPhoto() {
-
-    document.getElementById("photoViewer").hidden = true;
-}
-
-document.getElementById("closePhotoViewer")
-    .addEventListener("click", closeWeddingPhoto);
-
-document.getElementById("photoViewer")
-    .addEventListener("click", (event) => {
-
-        if (event.target.id === "photoViewer") {
-            closeWeddingPhoto();
-        }
-
-    });
-
-document.addEventListener("keydown", (event) => {
-
-    if (event.key === "Escape") {
-        closeWeddingPhoto();
-    }
-
-});
-
-
-// UPDATE TEXT HELPER
-
-function memoryText(id, text) {
-
-    const element = document.getElementById(id);
-
-    if (element && element.textContent !== text) {
-        element.textContent = text;
-    }
-}
-
-
-// CHANGE MAIN COUPLE PHOTOGRAPH
-
-function updateMemoryCover(afterWedding) {
-
-    const mode = afterWedding ? "married" : "before";
-
-    if (coverMode === mode) return;
-
-    coverMode = mode;
-
-    const cover = document.getElementById("memoryCover");
-
-    cover.hidden = true;
-
-    cover.onload = () => {
-        cover.hidden = false;
-    };
-
-    cover.onerror = () => {
-
-        // Use the pre-wedding photograph
-        // until the wedding photograph is available.
-
-        if (cover.dataset.fallback !== "true") {
-
-            cover.dataset.fallback = "true";
-            cover.src = "./Images/couple.jpg";
-
-        } else {
-
-            cover.hidden = true;
-
-        }
-    };
-
-    cover.dataset.fallback =
-        afterWedding ? "false" : "true";
-
-    cover.src = afterWedding
-        ? "./Images/Wedding/wedding_couple.jpg"
-        : "./Images/couple.jpg";
-}
-
-
-// AUTOMATIC WEBSITE TRANSFORMATION
-
-function updateLifetimeMemories() {
-
-    const now = new Date();
-
-    const afterWedding =
-        now >= memoriesWeddingEnd;
-
-    const isTamil =
-        currentLanguage === "ta";
-
-    document.getElementById("marriedMessage")
-        .hidden = !afterWedding;
-
-    document.getElementById("weddingGallerySection")
-        .hidden = !afterWedding;
-
-    updateMemoryCover(afterWedding);
-
-
-    // BEFORE THE WEDDING
-
-    if (!afterWedding) {
-
-        memoryText(
-            "memoriesTitle",
-            isTamil
-                ? "எங்கள் இனிய நினைவுகள்"
-                : "Our Beautiful Memories"
-        );
-
-        memoryText(
-            "memoriesSubtitle",
-            isTamil
-                ? "ஒவ்வொரு தருணமும் ஓர் அழகிய நினைவு."
-                : "Every moment tells a beautiful story."
-        );
-
-        return;
-    }
-
-
-    // AFTER THE WEDDING
-
-    memoryText(
-        "memoriesTitle",
-        isTamil
-            ? "எங்கள் திருமண நினைவுகள்"
-            : "Our Lifetime Memories"
-    );
-
-    memoryText(
-        "memoriesSubtitle",
-        isTamil
-            ? "என்றும் மறக்க முடியாத இனிய தருணங்கள்."
-            : "A beautiful beginning. A lifetime of love."
-    );
-
-    memoryText(
-        "marriedTitle",
-        isTamil
-            ? "இனிய இல்லற வாழ்க்கை"
-            : "Happily Married!"
-    );
-
-    memoryText(
-        "marriedNames",
-        isTamil
-            ? "கிஷோர் குமார் & சுபஸ்ரீ"
-            : "Kishore & Subashree"
-    );
-
-    memoryText(
-        "marriedSince",
-        isTamil
-            ? "12 பிப்ரவரி 2027 முதல்"
-            : "Together Since 12 February 2027"
-    );
-
-    memoryText(
-        "journeyTitle",
-        isTamil
-            ? "எங்கள் இனிய பயணம்"
-            : "Our Beautiful Journey"
-    );
-
-    memoryText(
-        "yearsLabel",
-        isTamil ? "ஆண்டுகள்" : "Years"
-    );
-
-    memoryText(
-        "monthsLabel",
-        isTamil ? "மாதங்கள்" : "Months"
-    );
-
-    memoryText(
-        "daysLabel",
-        isTamil ? "நாட்கள்" : "Days"
-    );
-
-    memoryText(
-        "marriedThanks",
-        isTamil
-            ? "எங்கள் திருமண விழாவில் கலந்து கொண்டு வாழ்த்திய அனைவருக்கும் மனமார்ந்த நன்றிகள்."
-            : "Thank you for being a part of our beautiful beginning."
-    );
-
-    memoryText(
-        "marriedQuote",
-        isTamil
-            ? "எங்கள் இனிய பயணம் இப்போதுதான் தொடங்கியுள்ளது."
-            : "The wedding is over, but our story has just begun."
-    );
-
-    memoryText(
-        "galleryTitle",
-        isTamil
-            ? "எங்கள் திருமணப் புகைப்படங்கள்"
-            : "Our Wedding Memories"
-    );
-
-    memoryText(
-        "gallerySubtitle",
-        isTamil
-            ? "காலத்தால் அழியாத இனிய நினைவுகள்."
-            : "Moments captured. Memories treasured forever."
-    );
-
-    memoryText(
-        "galleryPending",
-        isTamil
-            ? "திருமணப் புகைப்படங்கள் விரைவில் பதிவேற்றப்படும்."
-            : "Our wedding photographs will be added soon."
-    );
-
-
-    // MARRIAGE DURATION COUNTER
-    // Uses the previously added marriageDuration function.
-
-    const duration = marriageDuration(
-        memoriesWeddingStart,
-        now
-    );
-
-    memoryText(
-        "marriedYears",
-        String(duration.years).padStart(2, "0")
-    );
-
-    memoryText(
-        "marriedMonths",
-        String(duration.months).padStart(2, "0")
-    );
-
-    memoryText(
-        "marriedDays",
-        String(duration.days).padStart(2, "0")
-    );
-
-    loadWeddingGallery();
-}
-
-
-// INITIALIZE LIFETIME MEMORIES
-
-updateLifetimeMemories();
-
-setInterval(updateLifetimeMemories, 1000);
-
-
-      
-
-
-    </script>
-
-    
-
-  </body>
+</script>
+</body>
 </html>
